@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T02:50:42.773Z",
+ "generated": "2026-12-29T10:36:09.289Z",
  "searchVersion": {
   "nyc": 2,
   "markets": 3,
@@ -10,15 +10,15 @@
   "ap": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "politics",
    "kind": "google",
    "name": "AP"
   },
   "reuters": {
    "ok": true,
-   "count": 5,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "count": 6,
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "politics",
    "kind": "google",
    "name": "Reuters"
@@ -26,7 +26,7 @@
   "reddit": {
    "ok": false,
    "count": 25,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "reddit",
    "kind": "reddit",
    "name": "r/popular",
@@ -36,7 +36,7 @@
   "tech": {
    "ok": true,
    "count": 98,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "tech",
    "kind": "google",
    "name": "Tech"
@@ -44,7 +44,7 @@
   "ai": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "tech",
    "kind": "google",
    "name": "AI"
@@ -52,7 +52,7 @@
   "pop": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "pop",
    "kind": "google",
    "name": "Pop culture"
@@ -60,7 +60,7 @@
   "music": {
    "ok": true,
    "count": 98,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "music",
    "kind": "google",
    "name": "Music"
@@ -68,15 +68,15 @@
   "nyc": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "nyc",
    "kind": "google",
    "name": "NYC"
   },
   "mamdani": {
    "ok": true,
-   "count": 4,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "count": 5,
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "nyc",
    "kind": "google",
    "name": "Mamdani"
@@ -84,15 +84,15 @@
   "energy": {
    "ok": true,
    "count": 88,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "markets",
    "kind": "google",
    "name": "Energy"
   },
   "quantum": {
    "ok": true,
-   "count": 9,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "count": 13,
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "markets",
    "kind": "google",
    "name": "Quantum"
@@ -100,47 +100,50 @@
   "robotics": {
    "ok": true,
    "count": 99,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "markets",
    "kind": "google",
    "name": "Robotics"
   },
   "games": {
-   "ok": true,
+   "ok": false,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "gaming",
    "kind": "google",
-   "name": "Gaming"
+   "name": "Gaming",
+   "error": "HTTP 429"
   },
   "mygames": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "gaming",
    "kind": "google",
    "name": "Your games"
   },
   "marvel": {
-   "ok": true,
+   "ok": false,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "marvel",
    "kind": "google",
-   "name": "Marvel"
+   "name": "Marvel",
+   "error": "HTTP 429"
   },
   "top": {
-   "ok": true,
+   "ok": false,
    "count": 38,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "top",
    "kind": "google",
-   "name": "Top stories"
+   "name": "Top stories",
+   "error": "HTTP 429"
   },
   "thecity": {
    "ok": true,
-   "count": 7,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "count": 8,
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "nyc",
    "kind": "feed",
    "name": "THE CITY",
@@ -149,7 +152,7 @@
   "lipress": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "li",
    "kind": "feed",
    "name": "Long Island Press",
@@ -158,7 +161,7 @@
   "verge": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "tech",
    "kind": "feed",
    "name": "The Verge",
@@ -167,7 +170,7 @@
   "ars": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "tech",
    "kind": "feed",
    "name": "Ars Technica",
@@ -176,7 +179,7 @@
   "techcrunch": {
    "ok": true,
    "count": 20,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "tech",
    "kind": "feed",
    "name": "TechCrunch",
@@ -185,7 +188,7 @@
   "wired": {
    "ok": true,
    "count": 30,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "tech",
    "kind": "feed",
    "name": "Wired",
@@ -194,7 +197,7 @@
   "li": {
    "ok": true,
    "count": 100,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "li",
    "kind": "google",
    "name": "Long Island"
@@ -202,7 +205,7 @@
   "gamespot": {
    "ok": true,
    "count": 30,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "gaming",
    "kind": "feed",
    "name": "GameSpot",
@@ -211,7 +214,7 @@
   "vgc": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "gaming",
    "kind": "feed",
    "name": "VGC",
@@ -220,7 +223,7 @@
   "polygon": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "gaming",
    "kind": "feed",
    "name": "Polygon",
@@ -229,7 +232,7 @@
   "variety": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "pop",
    "kind": "feed",
    "name": "Variety",
@@ -238,7 +241,7 @@
   "thr": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "pop",
    "kind": "feed",
    "name": "The Hollywood Reporter",
@@ -247,7 +250,7 @@
   "billboard": {
    "ok": true,
    "count": 10,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "music",
    "kind": "feed",
    "name": "Billboard",
@@ -256,7 +259,7 @@
   "pitchfork": {
    "ok": true,
    "count": 30,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "music",
    "kind": "feed",
    "name": "Pitchfork",
@@ -264,16 +267,16 @@
   },
   "photos": {
    "ok": true,
-   "count": 23,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "count": 14,
+   "checked": "2026-12-29T10:36:09.289Z",
    "kind": "enrich",
-   "decoded": 27,
-   "tried": 28
+   "decoded": 13,
+   "tried": 15
   },
   "reddit-subs": {
    "ok": false,
    "count": 40,
-   "checked": "2026-12-29T02:50:42.773Z",
+   "checked": "2026-12-29T10:36:09.289Z",
    "section": "reddit",
    "kind": "reddit",
    "name": "your subreddits",
@@ -1456,6 +1459,150 @@
  ],
  "politics": [
   {
+   "id": "ap-pwmjka",
+   "title": "World shares advance despite losses in US technology stocks after strikes on Cuba",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNOG5oR3N3ZnRqaU5oQVdOWldqOVdZdGdNZi14U19aSzAyVnZvQU03SnFiVy1YUHZIMEJTcDQ4eU9ZUnFMSWR0M3dYekNkRlN3WjR2UWlnY29yVW5yOVBuUnJlS29hdWN0UGdVd0F0dGRLUE9EYlpxak9iM0hJSTd5eHNpV2ZxWFZtREsweTc5WHNYSFlxZExRZVdB?oc=5",
+   "date": "2026-12-29T09:46:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-1xq9zc4",
+   "title": "Taiwan pushes back against Trump’s repeated suggestions the island is part of China",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPQjIyd0hFV3FNLUtyUlVGMWwxbXpfdzh5a3RLeE1iOERJU1pWMmUtSS1XSjM3dVdmcmdqRGZSaU90R3NVTnFJc0F5Sm5JNDgtNl9tUmp6NGRqT3ZBOVFxbHQ4WG9TMnY1UV9senBnQkNudlJXLUJlc1FZVUtGdkhsekNxWEY3bm5EV014SUhmR0w1dE1tYUVLWkFRbzNVWnB4UnhkWXFtdEFWZw?oc=5",
+   "date": "2026-12-29T08:51:43.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-w9j2x0",
+   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
+   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
+   "date": "2026-12-29T08:47:42.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-26T19:35:42.709Z"
+  },
+  {
+   "id": "ap-1oc96nv",
+   "title": "Trump’s proposed remittance ban threatens a lifeline for Somali families already facing hunger",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa2h3eFBuSDVQZFd0RmtJSzZHbDIzOVZXT2tOd3dUT2FNLTB5NnhVMjg4c1ZqVXpVZ3ZWLVg5UFhRODRGbFFULV9vYkRBV0lFN3RielEwWWd5blhtdDlxQ3dJXzVZLUpqanlKZ2QwZ0ZPSkRFaktHMnRjc1FrMjFZdF9YVzVtenduQUZtb3ZGWF9OdkFtTVhZ?oc=5",
+   "date": "2026-12-29T08:27:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-e6befz",
+   "title": "Plane crashes in Nigeria, killing 4",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmJ0WHBPTnhhZU9vSHJnN1RuVWNxU0hsQmFDdWdTaldvcENzM2J4SXpNRHphUGhwWEFfdnAzQk9QOWtINUoxN1VRVDBhVE1wM3Z2djFaTXBIVjhEQnhLZXNvVklvVmsxbEZOV1NNMGg4MHpHcEZ2ci1NVVg2djZlaUNya2c3V054SURLbTVvS3Y5V2lhNnVwcnVEVlNLZVJM?oc=5",
+   "date": "2026-12-29T08:12:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-jllfpi",
+   "title": "Mongolia enthrones an 11-year-old boy as its new spiritual leader",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOQ21Nb1ZMakRjQUIxenNReDJiWmRmbkNBUVJaQm5FNm41SzdMZHNaOTJ4TldUMzU2d1JLd1hSNWlNdG10Wkh6XzJhVGxid3ZjTmhwbHdndTF6UTg4TGN5RkM4OUFBNUNDX291RVViOURxMVM2RjY2UFdNc3FsTzllMC0tS280OXpxeHRhbHBwcXdwU3RHMWNHMDhzWTlXbmIwWFZVYjFZcTluMVE?oc=5",
+   "date": "2026-12-29T07:25:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "reuters-9v08c8",
+   "title": "US hits Cuban military plant that officials said in April made fuel-saving stoves, repaired fishing boats",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
+   "date": "2026-12-29T07:12:22.000Z",
+   "source": "Reuters",
+   "domain": "reuters.com",
+   "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
+   "id": "ap-1i68tcv",
+   "title": "Romania’s dancing bears pound the streets as ancient ritual returns for New Year",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONEFpWkMyOVRoRmxnc2ZjN0NHanNRRHBiSmladWo0alZZQUhqM29fNGlEVXdyNnpLMjBUOUJneWVpOFJUQTRWbk9SOWVVYnFWbmZVS1g3Y2Jjd29FV3NJZTluRWFlVlp3RWNYYkF3N2owQjRBemNCM0p2cVhydHlVSmRPTnRSWm4xNThPc19hX3ZDaUpQT0k4T0VRRkR4X0F5Z1E?oc=5",
+   "date": "2026-12-29T07:03:07.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-10z5him",
+   "title": "South Korea’s foreign adoptions fall to 0 for the first time in decades",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPYXZfRzZBSVY3WTVSRW81OFhyTmhrZGdVVHc1MURRbDRONjA0TUhHdW5XZU5tVzFCcFV1RnJ4S0ZreEtYczREdWtaSF82YkNpTS1ySHFpazhCWm5Vc1FxRUp0NUE5WnBoWU5ENFd0eFN6WVl4UlYtckxVUmt5TC1WOThRSGNUaTQ1anh0MUlwdFJOcVR6bkNwMkxxeXdQbmJr?oc=5",
+   "date": "2026-12-29T05:37:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-zr3q27",
+   "title": "Gibbs scores 2 TDs, helps Lions hold on for 17-10 win over Giants to set up matchup with Bears",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRE9xYmtlSV9Jdlg5SlVGUTM3RUdWTkRBYTBJeUczS1p4RGVzdllJZ2EwdWNoa3N2UEZqY29weWMtU19YaldxZUY3OGYyNlRnRmh6TjA4ZXVPV013MkJBTWJpajRPbWZjVE9mMXBsRml1UHdqLVRsZ1hQT0RQdmo3ZWZKb0k?oc=5",
+   "date": "2026-12-29T05:24:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-zhx4hs",
+   "title": "Gadi Eisenkot",
+   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
+   "date": "2026-12-29T05:03:03.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-26T08:20:38.985Z"
+  },
+  {
+   "id": "ap-sg26nn",
+   "title": "With Cuba strikes, Trump again seeks to assert dominance over the Western Hemisphere",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRFNvWEZYLU02b09POVhPOFgxLTgyeEd0U2ZIQXpVWkhIeVpLSDFIaDZtYmIwZVlFeU12UG4yZ19GcDZvU201ZUVVYWlEVGFKU05nU0phWC1rcWVhSlFQUHprUVZIWjgzUDdhVm1felVaTkNqYVhNaWRkWmVkNGNRYWg2MXNsbUdORjhUNW1rRm14cDFHR1MtRjViQWV6WEZ6MXN2eHI1MGY?oc=5",
+   "date": "2026-12-29T05:01:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-ld8evg",
+   "title": "Pickleball surges in Asia with online cool, personal connections and financial incentives",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPWmlMLXhCcHI0RElyTWFDOFRqOS13Q0dGUkFXdm1TZ2x5OFRPQUJKbUJpVm9uanp5S2NlTjk5ZzZrNTBVdVZkamdUaTIyNU9tckZVZUlkU0dhSDk0a2xSQ0dMYjhVZmxXUUktYkFWZzJwcVVtbHZ5cTVfalIxcnZuRERoX2VSYkIwYjBieHpvTEhKNVpWLUU0NEVYRU5hck1sdllwRXp1VmRpRlhjLWFsMDJ5WE9wVUJ0N2VRdGdn?oc=5",
+   "date": "2026-12-29T03:53:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-9i9d16",
+   "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
+   "date": "2026-12-29T03:51:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
+   "id": "ap-13wnkf6",
+   "title": "Woman shot by Oregon police officer in a parking lot was unarmed, investigators say",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZ1ptcnBuZTBUTThRSTRmMUZ3cjZ3WXBMdXBRbEdvSGJjLVpvOWZqRjhiaGl3RFRxbWc2V3o5U25oOEZnZFR5aUhOM0JYQUJTSzd6THZYT3pnWEdZOVJKRE9TVk11SVl0RXZWaFdyTUhySm4wN2lDVEJoSEJsV1A1QkVWZ005bE5sbGVRSHpLZzhhdkVRdjUzbVk5N3hqV1E?oc=5",
+   "date": "2026-12-29T03:33:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-1li1v0u",
+   "title": "Nuggets waive veteran player DeMar DeRozan, ending short stint with Nikola Jokic and the team",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3VCNEdyRmp3R251SVB4Q040Zm9vZm9aeEtVcWxKTFZjUGFMODV5N0liSzVNb3B5MnRUZ200U3BWeTFFTmxKVWs0b1N6TE4tWkYzSjNrZzkwOXZ1WTdjMm9SUGpaY1BiN0tncmg1UmFIc1l4T0k3N3VRNXN3WTI3VmRMNS1mWm9z?oc=5",
+   "date": "2026-12-29T02:43:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
    "id": "ap-67noox",
    "title": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzOGQtelF1elZCU3FxU2NoQUpDbGMweEszcGlpNmM4VTFtSGE0bkFZOU12M1dUcjQxbFVvS2VkcXpEb3p3SmdCWHhaRFY4ZGlJR1dsTk5YSENTd3dKZWNtZjB3VTFVQ1pVY3dMWVEtV3JfelhOb2YyTWxjRENnWlU?oc=5",
@@ -1510,6 +1657,15 @@
    "seen": "2026-12-28T19:52:44.076Z"
   },
   {
+   "id": "ap-11if00g",
+   "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdU1TeFdKUXhyd2RDejI2Tlc0b1NTRUhjeW1GOG9FSU1kdWRZSnZLWFNCdTNTNnJYelF1QWpieGRpSG52VlcyTmRIZjRFMkZJY0NlcG16TUhhV0ROSFVZLVBKQmU0ZVVwUXZGcThJbTIxUzFHN3ZkOUdpTGhjZFkxZFJhOE9VQXdmcWxVNDdwRTZ2dXNSNTF4SzNzRTE?oc=5",
+   "date": "2026-12-28T23:32:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
    "id": "ap-1drnq96",
    "title": "Man dies after California Sikh temple shooting. Police say no evidence of faith-based hate crime",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaU9RQUlMMjJuQWMtV2l4Q3hDQmxwRTJaUlNlYVVDOER3YjlORnYxRkkybkJtc0R6Z0JnV3NsSjE4REtvcVVza3FWRDFjZDB1ekVJN2JMNnBIODA3aUJzUTlIY3Fzek5SRjRaWEI5OTFuYjIxYWZNQWlzRVhVWmtSQVFnTzdCY2hpdlIwRm8yX3NpazJXOXhlUzBrcXg3UzMxM0NXeHZBR0dUMXVadUxUaXh3?oc=5",
@@ -1546,33 +1702,6 @@
    "seen": "2026-12-29T02:50:42.773Z"
   },
   {
-   "id": "ap-1li1v0u",
-   "title": "Nuggets waive veteran player DeMar DeRozan, ending short stint with Nikola Jokic and the team",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT3VCNEdyRmp3R251SVB4Q040Zm9vZm9aeEtVcWxKTFZjUGFMODV5N0liSzVNb3B5MnRUZ200U3BWeTFFTmxKVWs0b1N6TE4tWkYzSjNrZzkwOXZ1WTdjMm9SUGpaY1BiN0tncmg1UmFIc1l4T0k3N3VRNXN3WTI3VmRMNS1mWm9z?oc=5",
-   "date": "2026-12-28T22:42:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-29T02:50:42.773Z"
-  },
-  {
-   "id": "ap-zhx4hs",
-   "title": "Gadi Eisenkot",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE8waVFqdTFFcXdmTlBoY0RNTWsxbzZ1M21XWFVVdHdxSkRhUnhiRTVOemh5TzlYT1NqZkc3bFA1Y1JNQWVqdjdHazRiRE8?oc=5",
-   "date": "2026-12-28T22:35:34.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-26T08:20:38.985Z"
-  },
-  {
-   "id": "reuters-9v08c8",
-   "title": "US hit Cuban military plant that officials said in April made fuel-saving stoves, docks",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaURMUXZ6NHYtWVo2V0FLSGljYXh2cXR6MXNMaVVYY3NCLXctTTBUWjBEdEVvNVF0RFNEdE5JVUtqcDdMNGFSQXNFVXFPZjZkcjdnak5MOENlQlc0WXJBbVZSWXBaYTJtR2ZhQnlINnkzbF9wQndRMzhmUkpFWWdUMHVmWGdnWTM2YXpQdUVqd2c2Y015VEk0N2xiZkNqdUdlOUVZVzBhbmVpc3NYaXA0SUlxYTZRclEwai1wMEcxWQ?oc=5",
-   "date": "2026-12-28T22:23:23.000Z",
-   "source": "Reuters",
-   "domain": "reuters.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
    "id": "reuters-5v6im",
    "title": "One dead, five wounded, after shooting at Sikh temple in California",
    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNSE1aSEd5UFhXOE93dGdFSmpGYk1WRlpWZkFOQTVmdVJnbWFFWS1ic3JFcTBDb1VpVmttSzlhZUdrSUxGUDFxQ2NoNnVFNFQxUjlmMnRjVkRsV2dXa2k3ZWRsSC05NUdxUkRZd3RXZmhNaHV4VkZUcUV3ZU9qcGFEMFQ2TUs3bnI0Q0tpRU5pMnJ1NTRJSFVsY0QtYmVQS240SXZDXw?oc=5",
@@ -1589,6 +1718,15 @@
    "source": "AP",
    "domain": "apnews.com",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "ap-90je2o",
+   "title": "How major US stock indexes fared Monday 12/28/2026",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMERoeTZ1LWJMcVZfTlFoV1p6WFY5S0wtWmx1UU10MDBDUmpFbTlPRXlSMFpRQXFfamFtQnBmNXBvc1hnMHlWY2JoVFc2Ml9nTWJxMkM5MEdCRjZVTElpUHdoNENuODI4T3dETU5MVC14NW1mN29hb0wwd0NoaFpfLXI5N3hVb2wyMTR3OWl6VUs2QzA?oc=5",
+   "date": "2026-12-28T21:42:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "ap-1rfz49k",
@@ -1618,15 +1756,6 @@
    "seen": "2026-12-28T19:52:44.076Z"
   },
   {
-   "id": "ap-9i9d16",
-   "title": "Cuban Americans mark US strikes on Cuba with a mix of celebration and concern",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajZKcmg4NHoxNlYzSFM3VVJ2WE15UDFjNWZHZVdoZXM5U3pMd0NEdHZZZ05JbkFqVEFsWlYtWlFVNDhYSXlIZUZWVVZ5dnF2Q2g2UlVrRnV0d2dERkpJaURQczlVTjR3X010X1AyZHdNSDhWbm5SS3FDcWY1VjRsdC1EV1RPTU0yS1VrekZVM0xPam5YV0dGQzNpUUgyWHNfZG5oQWZwSm5rWG9EZDRlcA?oc=5",
-   "date": "2026-12-28T21:03:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
    "id": "ap-jdyifu",
    "title": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnZoTmlIUEtDMkVkT3RsZ0sxMFJ3WDloRTV6cXl1Qlh2VEp1LWtSNWk3bkxBZkJqQ2JzdUtmWDZuQUdrSzY2YU95UU5CWlF3TXR2OUJzSDh5T3VvOWNyN1hnVFZHUG1idlBsTXk5ZVpuT3l0WXAzT0xQd3g3U3g2WU9ob1pXSXhhX0Rjb3NtX2VaZ1ZoT3N1cExlNmpZN2JMNGc?oc=5",
@@ -1634,6 +1763,24 @@
    "source": "AP",
    "domain": "apnews.com",
    "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
+   "id": "ap-1vpns23",
+   "title": "Cuban president says the country isn’t a threat to the US",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYkluSFl0RFJiSkF4QVZGM2F4dTJ2bWJqTDc3dXRQQXFrOXpWbXNIWDlMZi1QbE5NdGNXRTAyN2ZUbXp6QzI4N1VwTmQ3X0V2S2MzU0d2eGFzdDBqSnRWNi01UUNyc1NFTmhLZ2xmeURuLVA5RnJ6cUV3Q09BcEx6aXdzS0tueklkUWVfelhVN0JDSUN2UXZ1QlNaMlVJN25faHg4VzhJMS11S0VzUVczeXY2U3M?oc=5",
+   "date": "2026-12-28T20:36:00.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "ap-syjxdy",
+   "title": "Oregon",
+   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE5KcnlkeDZHOFd1cUZ4d0Q0REFIUXNiZHNTejkwVUstQVBJRVdxd1NKaXM3a0l4TkUtbGlNWkk2cDUyZ00?oc=5",
+   "date": "2026-12-28T20:33:15.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "ap-msjcaw",
@@ -1753,13 +1900,13 @@
    "seen": "2026-12-28T19:52:44.076Z"
   },
   {
-   "id": "ap-w9j2x0",
-   "title": "NBA Scores & Daily News | NBA Stats, Scores & News Today",
-   "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTFBwMFNyak8wbjBIcmRoX2hyLUNMU3o2NzFoa3UtTFl4UUFQU18tWnVzUWxhZGsxRS1IRXFWdWhoVQ?oc=5",
-   "date": "2026-12-28T17:18:20.000Z",
+   "id": "ap-1plr95b",
+   "title": "A guide to the (sometimes strange) health advice you may have seen in 2026",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQbXp0MEotTzEzVDYwY0J1VWV3cENOejBWNkpFQUoxcklCaE1hV1cydlNndjE3Rk54RGJqbmR6RG01ajFEX2FlaGNDOEcxcnRRQ1dlQWlTODc1RVVtTjdXNW90TWZ4cGE2c093V0VEUkxpTlRnVF9EQ1lWR1FUQU9RYXo2U0s2bTZTbGptQ3ZFM1VxdjloeWJrM3JDQktoeGZCTTF4MmNWX0RvLWRST1RCbm1tVGhsNlpRbW5jSU9FMXlobms?oc=5",
+   "date": "2026-12-28T17:24:00.000Z",
    "source": "AP",
    "domain": "apnews.com",
-   "seen": "2026-12-26T19:35:42.709Z"
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "ap-1h63gil",
@@ -1771,13 +1918,13 @@
    "seen": "2026-12-28T01:30:11.132Z"
   },
   {
-   "id": "ap-11if00g",
-   "title": "Trump signs a law upping compensation for medically retired veterans with combat-related injuries",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdU1TeFdKUXhyd2RDejI2Tlc0b1NTRUhjeW1GOG9FSU1kdWRZSnZLWFNCdTNTNnJYelF1QWpieGRpSG52VlcyTmRIZjRFMkZJY0NlcG16TUhhV0ROSFVZLVBKQmU0ZVVwUXZGcThJbTIxUzFHN3ZkOUdpTGhjZFkxZFJhOE9VQXdmcWxVNDdwRTZ2dXNSNTF4SzNzRTE?oc=5",
-   "date": "2026-12-28T17:00:05.000Z",
+   "id": "ap-1vpw1th",
+   "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5",
+   "date": "2026-12-28T16:48:00.000Z",
    "source": "AP",
    "domain": "apnews.com",
-   "seen": "2026-12-28T19:52:44.076Z"
+   "seen": "2026-12-28T08:47:48.989Z"
   },
   {
    "id": "ap-1sg51ld",
@@ -1832,15 +1979,6 @@
    "source": "AP",
    "domain": "apnews.com",
    "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "ap-1398nfa",
-   "title": "Surging healthcare costs are forcing schools to hike teachers’ premiums and cut positions",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDAxR0tqQ29OYm11Z21QamxLVGtIWkJuRXlJRUl1d3N4WE5EMEdTNjdZa3k5VHM0YmJYeVRFUndXdVdOVVljcms4M1VkcWlWa3p0dHNiRDJfbjJ3XzlRQWtCMnJmdExBdVVOcHk0YXZUMkpFMl8td2pDdVVTV0loWkU1NWtFc1dXVzRRVVdMYlYyM1VYWlJrc0pQZVpzbkNwLTVnOWpDLTF4WU5FYTF4QWFB?oc=5",
-   "date": "2026-12-28T14:15:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T08:47:48.989Z"
   },
   {
    "id": "ap-jvm3c7",
@@ -1934,7 +2072,7 @@
   },
   {
    "id": "ap-vdc4q5",
-   "title": "Putin hosts Slovakian prime minister Fico, a rare visit to Moscow by an EU leader",
+   "title": "Putin hosts Slovakian Prime Minister Fico, a rare visit to Moscow by an EU leader",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPblRSUkFQSmxVYXBPOW0wb0dKRTR4Um53V1VuODVaemQzeTFXQTNjZThla01IRG11VW9mNDNPbnc1RnlwRElMZUxSTW5jMUJnYy10c1ZmRW0tczdnTHhQNnpNOUJ4VGVSQ3BqUnhVWTV5a2VOT2VYVUpNX0RiNHZQa3FER3BCMmpLdlpmWmhMTTc5MzFZX1hnM0NQRnpEbTA?oc=5",
    "date": "2026-12-28T10:29:00.000Z",
    "source": "AP",
@@ -1949,15 +2087,6 @@
    "source": "Reuters",
    "domain": "reuters.com",
    "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "ap-1vpw1th",
-   "title": "A history of US-Cuba tensions from revolution to Trump’s energy blockade",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOHR0V1Bual9Td2FQTDJ5REJrU05uZjhSRUgzejdDNEZUVzVweHdDaEtWZVJsUVhPbTVjOFp6WGdLZjNBSWpuWFdtRFpON3ZBVkktUTFMalgxaU5IMUtkc2IxNk5qaFQ5dzdFRFBUaXZoM2lZeG9EcHJrYmd6MFAwTEF0ckc3eHpuZ0J3SWtsTnVaaWZRN05CX1pSX1Y?oc=5",
-   "date": "2026-12-28T08:49:30.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T08:47:48.989Z"
   },
   {
    "id": "ap-7kx69k",
@@ -2068,6 +2197,15 @@
    "seen": "2026-12-28T08:47:48.989Z"
   },
   {
+   "id": "ap-1398nfa",
+   "title": "Surging healthcare costs are forcing schools to hike teachers’ premiums and cut positions",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUDAxR0tqQ29OYm11Z21QamxLVGtIWkJuRXlJRUl1d3N4WE5EMEdTNjdZa3k5VHM0YmJYeVRFUndXdVdOVVljcms4M1VkcWlWa3p0dHNiRDJfbjJ3XzlRQWtCMnJmdExBdVVOcHk0YXZUMkpFMl8td2pDdVVTV0loWkU1NWtFc1dXVzRRVVdMYlYyM1VYWlJrc0pQZVpzbkNwLTVnOWpDLTF4WU5FYTF4QWFB?oc=5",
+   "date": "2026-12-28T05:42:35.000Z",
+   "source": "AP",
+   "domain": "apnews.com",
+   "seen": "2026-12-28T08:47:48.989Z"
+  },
+  {
    "id": "ap-1jp7y45",
    "title": "Investors brace for a wild 2027 as US curbs and tumbling stocks deflate Asia’s AI bubble",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNRnBxMlF2OVg5bm44ZWIwYjlLSzVkM0RqUE1taFJNbVRpMFRrbzZ3NVgxNnpubnZhOURZT1JLZS01SEVtbzhsR1ppRUs2dldhakt4MXlwdjRpYlNLbFo2ZFVfVW0xTHRlZXhleGJ3ZlFuNXY3TnM3eUhZM0VCM210YW9TaEh3Vll6M0E?oc=5",
@@ -2129,144 +2267,29 @@
    "source": "AP",
    "domain": "apnews.com",
    "seen": "2026-12-29T02:50:42.773Z"
-  },
-  {
-   "id": "ap-1dni3ez",
-   "title": "Maple Leafs fire coach Jim Hiller and hire Gerard Gallant as interim coach",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNLW1iLUk0TXFUa2N4d0F3VlRWZkpYelRBeUdSZXpmX1hkUUpreTNRNnRuWFVMSlhERDEtNER1eEhSZU9GNFd5M1ZxdlljUVNHT2QweHJDa2NscHhKSFAxVlJacmNrdGc0QWVtY0FVMFNEb3ROWjlicGlBM20yaWN2SW50OW41S293ckpaR1BleWx3RkZhTHFIaHFn?oc=5",
-   "date": "2026-12-28T04:33:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "ap-13ejjjk",
-   "title": "California",
-   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5lZElDblFaYWZwaTFzV095cEJ1SUZHUEVWRnIxSXJRS2t0NmY3MXhTR3phT3YzT3lCNkZEdFJ6TjdUNjQtMmhOUA?oc=5",
-   "date": "2026-12-28T03:08:26.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-27T09:55:50.842Z"
-  },
-  {
-   "id": "ap-265dbl",
-   "title": "Maryland",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBZRGdzVEt5MGozbEdfX3ZFZ0dObnBUQmctdWtPeDB1dGhaUkhOeTBkQ2FlbktvTk5zN1JxWWNuTk9ydUp3NHc?oc=5",
-   "date": "2026-12-28T02:53:35.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-27T16:51:31.659Z"
-  },
-  {
-   "id": "ap-1g8yhm4",
-   "title": "49ers and coach Kyle Shanahan leave Kansas City with a familiar result against the Chiefs: defeat",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR3VnVnpxem11RlRPRXJKMzBnWV9uNXlxcmJEMDg1MlhyQkFHY2VfUERfVFR4OFVMazZzNkpqUWhvS2lORG9YWHIwaTd4VW1LcnlJYjZHaGljdVJhMWRwMDQtUlRZWGRwbVc5OUNlR2lYUzZ0cHRFdlZkUXU4amJfN2RIeWJuejRDcWYxWnUyNA?oc=5",
-   "date": "2026-12-28T02:01:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "ap-1f5cr0e",
-   "title": "Ohio",
-   "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE8xOXluQWtwTGprc2dkRnBmUEJuU1BmWjlsNFNmb1pZRF9NYTJySnF0WTVnTDZDZEZETXZHQkpZdWU?oc=5",
-   "date": "2026-12-28T01:58:17.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-27T02:45:38.958Z"
-  },
-  {
-   "id": "ap-8unw85",
-   "title": "Mahomes throws 2 TD passes and the Chiefs shut down the 49ers' high-scoring offense in 20-9 victory",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNNzItRnNvaEdlb1ZwSHZ2X25YV0tpcVpBUjBxWnNYb2RHRDI4Z3dUdENwdXhSajZGRWpjMl9UZ3NUZTJCUWcxWG9HZmlWMnRTaUV2ZExvNXlpZVZ3azdNanRCVWpuNEpRa1BYOHFhTFN5MFFQa2pHeHNwbG1lNmcyVk1KUVFEc2JLTE8zdTlza3BTNC1icW83RC1YZHFXRVpkSkhuNHhsSQ?oc=5",
-   "date": "2026-12-28T01:40:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T08:47:48.989Z"
-  },
-  {
-   "id": "ap-i9vb2w",
-   "title": "Pirates ace Paul Skenes and gymnast turned actress/influencer Livvy Dunne announce their engagement",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjFxcU5VY0pJbzZfNVBRamtNX01CZ0ZxdVYteGdnalJoSHljU1c4VFJuQUIxWFdoMnU3aVd0am5tbUZ2dk1nalNmbmxsdHVWYlVHQXBzbElJdzFxeDFZT3FTTHpnMmg2WWtpSTNXVUFYc1RnLWYtbWVwVjBtM3l1YmZNbHpEeFNZN01F?oc=5",
-   "date": "2026-12-28T00:32:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T08:47:48.989Z"
-  },
-  {
-   "id": "ap-nbfstx",
-   "title": "Russia-Ukraine | Breaking News & Live Updates",
-   "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE05dU5fdEx0UThlV1ZJRHRsY2dpalBXU0lPdkdndHY3QXBvUUhoWDhabS1PNzlOelV1UWhjdkNTZ19EWnVjcndORXl1WlFVZw?oc=5",
-   "date": "2026-12-28T00:17:54.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-26T08:20:38.985Z"
-  },
-  {
-   "id": "ap-1wwlc6h",
-   "title": "A stampede ahead of French rapper Tiakola’s concert in Cameroon kills at least 21 people",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVW5FaU16ZGNmVmFxbm9DOUFtbk5wYnBmWEQ0TTluWVIzNGgzamdXcFlyTEpBSkdaSElhOHF3NHFGMHlrbzVIekowandJNDNGd3dJZjhmbFl1ckhiSFh1UjUtUG41V1lVbm1YZGVrTm9zS2Y2b09UMkJKUmcyX2dsX2ZuQnhFRGRHQ0lNOGJVbFBZY3VxY2hsQnR6c1NyanU3eDB4NXc2S1lraEtXdXVVSnlqOVQ?oc=5",
-   "date": "2026-12-28T00:04:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-27T16:51:31.659Z"
-  },
-  {
-   "id": "ap-pf5d1r",
-   "title": "Jets soar past Patriots 34-0 as Cade Klubnik steps in after Geno Smith injures knee",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaHcwYU5WajVnaGJPbjAtVThoQ1lUQUVzUTBtQW5yMzNBdmRJZVZDcGF5WDduRzFsT24tRDN3WlhWWEtkQzBmVE1iRWZ5eWlCOUk4Nkw5WkVfc0VEV052NkYyWWZENm5NMEhIcVlRUXFQWWt4b3JKWGRkOUIyRUNHQXliMFduQXlLNTBrSXRvN1k?oc=5",
-   "date": "2026-12-28T00:01:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "ap-ud77i4",
-   "title": "Israel",
-   "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9NOEllM0V6d2pNSU82SmxCRmNYRWxZaWJ0bC1XNFRZMUNlRFZIRC1rT2ZHUG12Mmw5dUg5ZHRxS3dHN1U?oc=5",
-   "date": "2026-12-27T23:57:02.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-27T02:45:38.958Z"
-  },
-  {
-   "id": "ap-1wll1o0",
-   "title": "Patriots get an ‘embarrassing’ reality check in stunning shutout loss to Jets",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOX2V0TWg0V1FrMWV4czdoRmdKZU1OZW9YWmhnZThUU1VvMU14RzRJdnl6S2hIQXhiWExfVmtOWExhYW9QM2x5aDFTTmktUVdNTElrUkIxTksyaVhLbjl3NFVtWkhTV01WdUxaR3V4Skt2ck9STUNYblppejUteGgtbFpNRFZHc1dfYjF3V0VkWDc?oc=5",
-   "date": "2026-12-27T23:56:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "ap-1fxqppe",
-   "title": "United States",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1WdHlBeTM2NEwzZzM0SWhvYVFmeHRfS3hndjdNa1hmNzZjLW9FV1NmSDdUUHFuT01hczBXNFpCenFjUE5RcVFSc25ISlc?oc=5",
-   "date": "2026-12-27T23:44:41.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "ap-1xgn326",
-   "title": "Florida",
-   "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1VR1BZZDhWRnBHb3hncWNPQ2VyMUx0QU9XU0dEbTdtOTdicnJTbEZyTUNkV3NTMlZ0TVJKMWc4QjFMaFRB?oc=5",
-   "date": "2026-12-27T23:37:55.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-27T16:51:31.659Z"
-  },
-  {
-   "id": "ap-y93s8k",
-   "title": "Trump says he won’t sign chips export control bill but it will become law without him",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa3RMaS1tNHR6NmJWeVp1WGo2SXlDZ2hLcGZCalhITFhoWDNKdlBRVjhkUzBxOGppLVEyQnJNc3VQYU4tM3FHZUdFc2ZEc3FzTUxzeGF2aWxzN2pMTzR0ZjhNWTJFVFpZQmtMTG5ZZXBqR1RGU0JXLVlBRHlRWnZyaG15QVJwaXZXazhYS0dNZzJaQWFSMUh3QQ?oc=5",
-   "date": "2026-12-27T23:19:00.000Z",
-   "source": "AP",
-   "domain": "apnews.com",
-   "seen": "2026-12-28T01:30:11.132Z"
   }
  ],
  "nyc": [
+  {
+   "id": "thecity-s4woan",
+   "title": "Pizza, Cabs and Rent Cost More New York Minutes Than in 2010",
+   "url": "https://www.thecityreporter.nyc/2026/12/29/cost-price-time-average-salary-new-york/",
+   "date": "2026-12-29T10:00:00.000Z",
+   "source": "THE CITY",
+   "domain": "thecityreporter.nyc",
+   "image": "https://i0.wp.com/www.thecityreporter.nyc/wp-content/uploads/2023/08/101722_pizza_inflation_1-scaled.jpg?fit=1024%2C683&ssl=1",
+   "summary": "How much time will a Mets ticket cost you? How much time for a dozen eggs? A new report from the city’s bean counter aimed to find out. What it found: More time is less money in the past decade and a half.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "mamdani-6m1rb4",
+   "title": "The N.Y.C. Minimum Wage Is Stuck at $17. Can Mamdani Get It to $30?",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcVcwS1RwYUxuMFJZd042Ujl3WnZQSkk4ZEQ2RF94Ulk3LUcxek5vNmk2YmdMNTdGNUVJdVNlX3hiMDBlZnU1WG5sMWdBYTlpNXNzMlhKeVE0c1dPdGs4MklJamZxU0FtblVObUE0Vkhrb2FhcnlRLXZ4T2x2cDVtelc1VXpOU1V5c1E?oc=5",
+   "date": "2026-12-29T08:00:05.000Z",
+   "source": "The New York Times",
+   "domain": "nytimes.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
   {
    "id": "nyc-17qagu3",
    "title": "Dangerous winds, flooding in NY and NJ Monday. It is 'very unpleasant outside.'",
@@ -2287,11 +2310,11 @@
    "date": "2026-12-28T22:41:00.000Z",
    "source": "Gothamist",
    "domain": "gothamist.com",
-   "seen": "2026-12-28T19:52:44.076Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://api-prod.gothamist.com/images/363069/fill-1200x650|format-webp|webpquality-85/",
-   "summary": "Advocates say school districts need clearer guidance before rolling out the state’s new graduation framework."
+   "summary": "Advocates say school districts need clearer guidance before rolling out the state’s new graduation framework.",
+   "tried": 1,
+   "seen": "2026-12-28T19:52:44.076Z",
+   "direct": 1
   },
   {
    "id": "nyc-cs33em",
@@ -2313,11 +2336,11 @@
    "date": "2026-12-28T22:41:00.000Z",
    "source": "Gothamist",
    "domain": "gothamist.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://api-prod.gothamist.com/images/363087/fill-1200x650|format-webp|webpquality-85/",
-   "summary": "“There were warning signs for years, and we need to know what was done about them, if anything,\" City Councilmember Phil Wong said."
+   "summary": "“There were warning signs for years, and we need to know what was done about them, if anything,\" City Councilmember Phil Wong said.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "nyc-1sy5tu2",
@@ -2326,11 +2349,11 @@
    "date": "2026-12-28T22:20:21.000Z",
    "source": "amNewYork",
    "domain": "amny.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://www.amny.com/wp-content/uploads/2026/12/DSC_1391-copy.jpg?quality=51&w=1200&p=q",
-   "summary": "Controversial streamer Calvicular and former White House Presidential Personnel Office director John McEntee were heckled by New Yorkers as they streamed from"
+   "summary": "Controversial streamer Calvicular and former White House Presidential Personnel Office director John McEntee were heckled by New Yorkers as they streamed from",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "nyc-1g3jg9g",
@@ -2339,11 +2362,20 @@
    "date": "2026-12-28T20:43:54.000Z",
    "source": "New York Daily News",
    "domain": "nydailynews.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://www.nydailynews.com/wp-content/uploads/2026/12/Mamdani-with-rubble-from-US-attack-on-Cuba.jpg?w=5333&h=3000",
-   "summary": "“New Yorkers do not want their taxpayer dollars spent bombing foreign countries,” Mayor Mamdani said of Trump’s attack on Cuba."
+   "summary": "“New Yorkers do not want their taxpayer dollars spent bombing foreign countries,” Mayor Mamdani said of Trump’s attack on Cuba.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
+  },
+  {
+   "id": "nyc-12u2hyl",
+   "title": "Nancy Guthrie family says they may leave Arizona over constant harassment: report",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FVTdEZmF1VjktRzc0Skx1djZZLWdYYmdXci1LUlpkbW1qdm91MXZ3VWRJTzJpdU1rZVNvMEpXOTQ2UUppeG9jbk5EcVByMFpuaW1xQ1V3MGU3NHplOWZkVE1TLWtlU1dXRVJVWW5EcElMSHlXWHZWSXJVWFk?oc=5",
+   "date": "2026-12-28T20:29:05.000Z",
+   "source": "New York Daily News",
+   "domain": "nydailynews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "thecity-uwaq4q",
@@ -2373,6 +2405,24 @@
    "source": "Gothamist",
    "domain": "gothamist.com",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "nyc-dpco5i",
+   "title": "Newark passes yearly budget a week before year's end, but with no city tax hikes",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNWZLWWdzWHBONWQ2cXVheGE5TlZmMWVsMzF6RTBiWkJIWC1xUDlmTG9RU19ZYm1GQUdJVGVPclRiQms0R3FCUEIwRnhaOG1iUmdPMTJvTjJPVnNWbWdNOTNaMjJJUldIelN1V1NHUUhmdk8tdHUxaDJrLTREUXI2bzJudllOMmkzZVRGUVlWTkpLaW1oVXBTcGlJY3NiMTAzLXh4QzhhLTA?oc=5",
+   "date": "2026-12-28T19:32:00.000Z",
+   "source": "Gothamist",
+   "domain": "gothamist.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "nyc-520ael",
+   "title": "Brother of wrongfully arrested Brooklyn man was the real rapist but also died in family crash: DA",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQ2F3X19HU3hXUVJlMVIyQzFxT2JtWGt5TDRJQ3JCN194ZVE1RDVLSG5rNVYtak5XdW1zMzZWR0hOZmZPQ3Z5clYtajBrVFhrQlBZTEdBU2MxQVI3bFlkcGtrMnpVZHlpV2ZVYTUyX002TTUyYzNwYU9QNnZGTEZDSVFmNjRjaDRZOUdRb0Y1WlRWMndwWDVOXzgxV1dldw?oc=5",
+   "date": "2026-12-28T17:45:43.000Z",
+   "source": "New York Daily News",
+   "domain": "nydailynews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "nyc-4iom3y",
@@ -2470,6 +2520,15 @@
    "source": "The New York Times",
    "domain": "nytimes.com",
    "seen": "2026-12-28T08:47:48.989Z"
+  },
+  {
+   "id": "nyc-6krlrm",
+   "title": "Kristian Winfield: Take Knicks’ skid-snapping win vs. Nets with grain of salt",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LSl9Id21ZVENhSkFnbGZlbzFDRkZ1UzFveEYtckVZOHZZUENYOTZlSVo1M3JTRHMtR2Z5QWJUdlBVR3o2N0lubzZXUmt6ZlNSRzkyLWEwQmFFRnFVei1ST1R2cFVQLVEta29ENTROTXdIamJEeHlyZUVXeEtIQQ?oc=5",
+   "date": "2026-12-28T02:04:06.000Z",
+   "source": "New York Daily News",
+   "domain": "nydailynews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "nyc-1sd80in",
@@ -2584,6 +2643,33 @@
    "tried": 1,
    "image": "https://www.amny.com/wp-content/uploads/2026/12/3368-26-Assault-110-Pct-TD20-12-25-26-Photo.jpg?quality=51&w=372&p=q",
    "summary": "Police say they are looking for a woman who attacked a straphanger inside a Queens subway station with a cane on Christmas Day."
+  },
+  {
+   "id": "nyc-6sqrax",
+   "title": "Cops release suspect photos in deadly Christmas shooting outside Queens nightclub",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdXFiaVFLampIcTVoUl9Mby1IeTAwb1ZLbDNaU3pVaE9QV1JIamZSR2dTZkdDSUd0WGc5cVZmR21YVGoxQnRlOTdRbDZ5NzJNeUo1MzItc1lDUUVpUmhDaTd6bnpzeGd0SUlJUjJFOFFXOHNJQ3EtV2Mxd2E5SnlfVzhKYzNLSzFjaURodm9tMnVCS3N5aS16RFBfazY0UXhwRE01TFNWb0pkZw?oc=5",
+   "date": "2026-12-26T22:16:32.000Z",
+   "source": "New York Daily News",
+   "domain": "nydailynews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "nyc-1fclryd",
+   "title": "Nets’ record-setting 3-point shooting is a gift that could keep on giving",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaEs0bmh1TWNPeWtsajF1UXpsNDF4TXF1Q3RwVXlwWHV5cHFic3N2TVlqNENCYnJtNDl2LXlBU3JkMWIyQUt3Qm11cGdLNHFrdzktMHg4ak5ZaEdFejFhTVNlOGJUSm5sWDhub05oc09SM0RiUWl1M1ZtTlB1cVFOMnJsZ1ltU3BPZFBXT0VB?oc=5",
+   "date": "2026-12-26T18:18:04.000Z",
+   "source": "New York Daily News",
+   "domain": "nydailynews.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "nyc-1yerk5g",
+   "title": "2026 YEAR IN REVIEW: The most notable cases and trials in New York’s courts this year",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5QaU9Cek1LUzRQV21hNEduZmp5cjgzOHNleUljS29CV1NSMEJza21IXzR2Yy1kR1FOQmtlZU16MGdnNE4ycG4taV8wdHdqUjdEbzBJcW1zM3RYa3NrUEJ0UnByOWlzOEhZRnpyUW5nRVNmcHBQSXc?oc=5",
+   "date": "2026-12-26T17:00:18.000Z",
+   "source": "amNewYork",
+   "domain": "amny.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "nyc-1svqkdc",
@@ -2830,106 +2916,48 @@
    "source": "Gothamist",
    "domain": "gothamist.com",
    "seen": "2026-12-25T21:27:59.520Z"
-  },
-  {
-   "id": "nyc-1kovbfp",
-   "title": "2026 YEAR IN REVIEW: The books that New Yorkers could not put down",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOUndjOHdQNWEyQ0c0a0ozVHZqN0xHQTRvU3ZPVFYxeV9Qb285NTYwMnAzb2o4UWFnTlN0X0VIYy1aWUVoeXNiRUZVaFk4QVBiM05nYlk5U0JrWTN1Z1piTGd0clBzNWFVQ29xMzVTc1c2RDRackV3UnNINzZQTUwtSFczbUdubTdiZTgxTURGb1RSMDFuWWpSQkFPRFE0Wm8?oc=5",
-   "date": "2026-12-25T16:00:33.000Z",
-   "source": "amNewYork",
-   "domain": "amny.com",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "nyc-u8yj1s",
-   "title": "Fiery Queens transformer fire lights up Christmas night, causes brief voltage dip across Manhattan | amNewYork",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lUUFzODVXdHRFLXctYk1WampZa0tTU25QNU1SXzdnZkw4UzNtb1Z4Z2xwZjRrX3hwX3N0NlVCaDE0M1IxWnlTZWJidjBzMFNQTkU3c1hzTE5mX05iQ1ZMUGxSY2swOWRUWlNBc09GX1BsVE1iRTJj?oc=5",
-   "date": "2026-12-25T15:32:08.000Z",
-   "source": "amNewYork",
-   "domain": "amny.com",
-   "seen": "2026-12-25T21:27:59.520Z"
-  },
-  {
-   "id": "nyc-1zv1xq",
-   "title": "Massive, crumbling Jersey City train shed could become jewel of Liberty State Park",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT3NpZi1mSmdGVjZUaDBpbEFha3RSdUV0WWR4VVN5NDFoMWZuRUYxVnZrNUQ1blBnMmo4OFhIVDNlM1JVM0EwNmJTS3hQNHplMmtkeHkzNTU3anZpc0UxMldIcUZBU1ZWcTdwbGROU0xqQ3E5US10elVNTGpnRnE3bFVvaWxSUF9hZkJheHFNUjhLakxzLXAwVS03aVlyZ0phSER0WFlmQkhKenZl?oc=5",
-   "date": "2026-12-25T14:02:56.000Z",
-   "source": "Gothamist",
-   "domain": "gothamist.com",
-   "seen": "2026-12-25T21:27:59.520Z"
-  },
-  {
-   "id": "nyc-1vagpq3",
-   "title": "Where to go in 2027: Gothamist's map of NYC’s public restrooms",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSlVhV01VRnJ1ZnVSOXZ3MjVORWdDN0g5aXB6bWFXMWFHYnRwWVhuenh5UUJ6VUU0MnpydXk0MzRwTTlpX0hqRGJvZTI1MWNHdDhEZlZ2LVhBS2g5OS1LTndIekVYQldGQ2hhdlluR3AyRE1NUUN6UG5oTi1FRjBadHFzd3hYUlZsblc0Ry1qYw?oc=5",
-   "date": "2026-12-25T11:31:40.000Z",
-   "source": "Gothamist",
-   "domain": "gothamist.com",
-   "seen": "2026-12-25T21:27:59.520Z"
-  },
-  {
-   "id": "nyc-1874iku",
-   "title": "What NYC neighborhoods pay more for groceries? This dashboard has the answer.",
-   "url": "https://gothamist.com/news/what-nyc-neighborhoods-pay-more-for-groceries-this-dashboard-has-the-answer",
-   "date": "2026-12-25T11:01:40.000Z",
-   "source": "Gothamist",
-   "domain": "gothamist.com",
-   "image": "https://api-prod.gothamist.com/images/362921/fill-1200x650|format-webp|webpquality-85/",
-   "summary": "The city released more than 30 datasets mapping the city’s food insecurity.",
-   "tried": 1,
-   "seen": "2026-12-25T16:20:15.528Z",
-   "direct": 1
-  },
-  {
-   "id": "nyc-1lp4bvt",
-   "title": "The lights of this small NJ city rival Times Square. Just look from space.",
-   "url": "https://gothamist.com/news/the-lights-of-a-north-jersey-town-rival-times-square-just-look-from-space",
-   "date": "2026-12-25T08:00:00.000Z",
-   "source": "Gothamist",
-   "domain": "gothamist.com",
-   "image": "https://api-prod.gothamist.com/images/362943/fill-1200x650|format-webp|webpquality-85/",
-   "summary": "Union City's mayor is a true believer that a brighter city is a safer city.",
-   "tried": 1,
-   "seen": "2026-12-23T21:13:40.087Z",
-   "direct": 1
-  },
-  {
-   "id": "nyc-1suivm6",
-   "title": "NY attorney general investigating unlicensed taxi app Empower for fraud, lawsuit reveals",
-   "url": "https://gothamist.com/news/ny-attorney-general-investigating-unlicensed-taxi-app-empower-for-fraud-lawsuit-reveals",
-   "date": "2026-12-25T08:00:00.000Z",
-   "source": "Gothamist",
-   "domain": "gothamist.com",
-   "image": "https://api-prod.gothamist.com/images/363024/fill-1200x650|format-webp|webpquality-85/",
-   "summary": "City and state regulators allege the company has circumvented fees and surcharges on millions of unlicensed for-hire vehicle trips.",
-   "tried": 1,
-   "seen": "2026-12-23T01:36:15.272Z",
-   "direct": 1
-  },
-  {
-   "id": "nyc-j6mg7q",
-   "title": "NYC and NJ travelers brace for another holiday of heavy rain and heavy traffic",
-   "url": "https://gothamist.com/news/nyc-and-nj-travelers-brace-for-another-holiday-of-heavy-rain-and-heavy-traffic",
-   "date": "2026-12-25T08:00:00.000Z",
-   "source": "Gothamist",
-   "domain": "gothamist.com",
-   "image": "https://api-prod.gothamist.com/images/363014/fill-1200x650|format-webp|webpquality-85/",
-   "summary": "Roughly 9.5 million travelers are expected to hit the roads over the next two weeks. Get comfy.",
-   "tried": 1,
-   "seen": "2026-12-23T21:13:40.087Z",
-   "direct": 1
-  },
-  {
-   "id": "nyc-nve64s",
-   "title": "Feds pull funding for NY social adult day care program amid fraud probe",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNNWFyeXJfS2VFbkcycC1nZU9JamlOMGd6VnhPRTNiS01yY1ZncFBueW9tRzNlVjRIMnZTRjhaVjg4ZVdoeXFDMjdhb29TTVMxT1ZSM3RIVTJsYjdGb01rb1pETzJGZWhSczlucU1qcHYyTFZBbW9LTVlYaGUxS3VEU3ZiOWVhcHVuTS1GcXp5cDJXSU1mVE9Wc0lERDRWdzA?oc=5",
-   "date": "2026-12-25T08:00:00.000Z",
-   "source": "Gothamist",
-   "domain": "gothamist.com",
-   "seen": "2026-12-23T21:13:40.087Z"
   }
  ],
  "li": [
+  {
+   "id": "li-1ccuomq",
+   "title": "315000 New Yorkers Lose Snap Benefits Following Federal Eligibility Changes",
+   "url": "https://longisland.news12.com/2026/12/29/315000-new-yorkers-lose-snap-benefits-following-federal-eligibility-changes/16q35rjXPzzOroPV3N6pwN",
+   "date": "2026-12-29T10:26:56.000Z",
+   "source": "News12 | Long Island",
+   "domain": "longisland.news12.com",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://images-cf.news12static.com/3kqcuzntcg31/746kmzhBAtgx8nVjNWov4j/c20bdd5b23d6d3f32b5a3f8a4778c018/2ad59b9a-bb97-4ada-887e-fb16aaaa3685.0000000.jpg",
+   "summary": "Approximately 315,000 fewer New Yorkers are enrolled in SNAP, commonly known as food stamps, according to a report by State Comptroller Thomas DiNapoli."
+  },
+  {
+   "id": "li-co9mfa",
+   "title": "2nd annual Nassau 'Girl Star' ice hockey game showcases talent, growth of sport",
+   "url": "https://www.newsday.com/sports/high-school/ice-hockey/girls-hockey-nassau-county-s2fi2kit",
+   "date": "2026-12-29T07:00:00.000Z",
+   "source": "Newsday",
+   "domain": "newsday.com",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://cdn.newsday.com/ace/c:ZTgzN2M4ZDEtNDUwYy00:ZjYxMTA5ZWMtZDIwYS00/landscape/1280",
+   "summary": "Girls spanning from middle school to varsity high school age participated in an All-Star hockey game held by the Islanders High School Hockey League."
+  },
+  {
+   "id": "li-m6pqfk",
+   "title": "Nor'easter pummels Long Island with high winds, rain, with possible snow dusting Tuesday",
+   "url": "https://www.newsday.com/news/weather/noreaster-long-island-weather-e1m6fdpf",
+   "date": "2026-12-29T03:41:39.000Z",
+   "source": "Newsday",
+   "domain": "newsday.com",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://cdn.newsday.com/ace/c:MGQ3MzliODQtNGQ0YS00:ODgzN2EwYzEtMTY1MS00/landscape/1280",
+   "summary": "The worst of the storm took place earlier Monday with rain and high winds tapering down toward evening."
+  },
   {
    "id": "li-1mcftk0",
    "title": "Connecticut Man Arrested For Mamaroneck Burglary",
@@ -2937,11 +2965,11 @@
    "date": "2026-12-29T02:06:12.000Z",
    "source": "News12 | Long Island",
    "domain": "longisland.news12.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://images-cf.news12static.com/3kqcuzntcg31/1v7kLRnEbAKcmsZEYJSnDC/60a8978d90572e56af8709c7b3a90b07/burglary_arrest.png",
-   "summary": "Police are on the lookout for other suspects."
+   "summary": "Police are on the lookout for other suspects.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "li-1x9ib62",
@@ -2950,11 +2978,11 @@
    "date": "2026-12-29T00:11:45.000Z",
    "source": "News12 | Brooklyn",
    "domain": "brooklyn.news12.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://images-cf.news12static.com/3kqcuzntcg31/67Aso1hjQ0ktp8dsRSqWZp/65770f738887e0dd1fdbd33462663642/f22dd71a-51aa-4ceb-97d6-d5e4f3834089.jpg",
-   "summary": "The man is facing charges for third-degree rape involving anal sexual contact with a person who was incapacitated, as well as second-degree criminal contempt."
+   "summary": "The man is facing charges for third-degree rape involving anal sexual contact with a person who was incapacitated, as well as second-degree criminal contempt.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "li-a7g6ky",
@@ -2963,11 +2991,11 @@
    "date": "2026-12-28T23:54:04.000Z",
    "source": "Newsday",
    "domain": "newsday.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://cdn.newsday.com/ace/c:OTdiNzEzNjYtOTVmOS00:YjViNjJiYmYtMzQxZi00/landscape/1280",
-   "summary": "Optimism for a change in the Communist government often was tinged with worry about what might come next."
+   "summary": "Optimism for a change in the Communist government often was tinged with worry about what might come next.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "li-1jvs75j",
@@ -2976,11 +3004,11 @@
    "date": "2026-12-28T23:48:16.000Z",
    "source": "News12 | Long Island",
    "domain": "longisland.news12.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://images-cf.news12static.com/3kqcuzntcg31/7crU0VY7wulSfogp1ht88U/f84d197f6294173bbb7f5dae1df26ee7/IMG_6633.jpeg",
-   "summary": "Stay with News 12 for the latest storm impacts."
+   "summary": "Stay with News 12 for the latest storm impacts.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "lipress-1v578wu",
@@ -2990,7 +3018,9 @@
    "source": "Long Island Press",
    "domain": "fireislandnews.com",
    "summary": "The holiday season will never be the same for Patrick Bridges' family and loved ones.",
-   "seen": "2026-12-29T02:50:42.773Z"
+   "seen": "2026-12-29T02:50:42.773Z",
+   "tried": 1,
+   "image": "https://www.fireislandnews.com/wp-content/uploads/2026/12/Patrick-Bridges.jpg?quality=51&w=323&p=q"
   },
   {
    "id": "li-1hnfrau",
@@ -3154,11 +3184,11 @@
    "date": "2026-12-28T15:51:00.000Z",
    "source": "News12 | Long Island",
    "domain": "longisland.news12.com",
-   "seen": "2026-12-28T19:52:44.076Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://images-cf.news12static.com/3kqcuzntcg31/7MNornzEXoOZpc3gsULaH4/e4fdc1b5993c47e5bb5fd4b146782985/candle1.png",
-   "summary": "Apotheke is a candle and fragrance store in Brooklyn where you can also book studio classes."
+   "summary": "Apotheke is a candle and fragrance store in Brooklyn where you can also book studio classes.",
+   "tried": 1,
+   "seen": "2026-12-28T19:52:44.076Z",
+   "direct": 1
   },
   {
    "id": "lipress-18w39qo",
@@ -3272,6 +3302,15 @@
    "seen": "2026-12-28T19:52:44.076Z"
   },
   {
+   "id": "li-1jfr4u9",
+   "title": "LIVE UPDATES: Nor'easter dumping 1.5-3 inches of rain on top of Christmas Eve flooding",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQZ2tSMjZBRThKOExKaWs0VDFaQnQ0VnVEa2MwRlZkMERzQXBXYTYxRWp6dzMzaXVaX0Mzc0RjejVpNHlua1BZM0RSS0F6ODkyWVVObWd6QXVacFVKNXN6SHdtZVJQT3h5bHRDZE9hZGgwdzRWYlFmN0tZa1I0bXRtbzNmY1M1TTlrMzRyZmN5RXk1dFVlQlM0Qm1jRmhqd2owY1JZRUVDSHhmMVFsTmRlUS1fX0g2WTNQS21JYks1T2JvdFNVWVIxYjI0QlNjS0RDRDUwQ0d6dTRPdmZ5b2xEUVZsNjJhTGpRMjBUZGdna2tnNEVTVkE?oc=5",
+   "date": "2026-12-28T03:06:45.000Z",
+   "source": "News12 | New Jersey",
+   "domain": "newjersey.news12.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "li-185xi8e",
    "title": "Stratford Woman Charged Following Shelton Road Rage Incident",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMlNqc2RuT285LTMtOWRmRnZWWlZlRG9EcFlGclhJYkh0eXRmREs1aG5JWnVaVUlvTDdwazZISm1PcFBkZTV4bDFLQ2QtUUZxY08tLUw1ck5SdEpZZGd2Y0QxMzlCbkFnbE9sSm5IcHNhOHYwOFRKNnVtWk4yYW9JZ0NtcVRiMVJpdmFEaWt5WXdaQS02ZFdheGYweVBaV3U4V3JRUkh4cE5hc05YMEd3Mmh6YXhsZlc0NzEta3V2Sk5OQQ?oc=5",
@@ -3279,6 +3318,15 @@
    "source": "News12 | Long Island",
    "domain": "longisland.news12.com",
    "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
+   "id": "li-bmfn4s",
+   "title": "Lirr Delays Cancellations Reported After Person Struck By Train Near Brentwood",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPWGtGNTd6Z3BIaHpUVl9aNUFvclJubXpxLWRXcHEtY0xIOWhtSUkxaWU0UFM3VjZJNmROMzd1bmlFVUN5Q3lHS1ZUVV9mN2xKbEhUYXNXT2ZreTBwcjcyYURWT05BanNoMW9tRmo3MUlGMGYxbV9vTG9MaDYtVTc4N0FZdjNrS1Jsb2JWb3hKbWtPNW1DOFg0Wm83SnAwbk5aR0hYbkFGUkVTbkVzN1FvbU93VEx0RVRMT3FKUTdWSnoxU2UwRUhzU0M2eWlRdkhIWTRDZEI1eWFkUQ?oc=5",
+   "date": "2026-12-28T02:02:50.000Z",
+   "source": "News12 | Long Island",
+   "domain": "longisland.news12.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "li-c1nx1g",
@@ -3345,11 +3393,11 @@
    "date": "2026-12-27T18:50:27.000Z",
    "source": "News12 | Long Island",
    "domain": "longisland.news12.com",
-   "seen": "2026-12-27T21:17:16.755Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://images-cf.news12static.com/3kqcuzntcg31/1S2O4W3Io0RG9sIFzgNQT2/b8321a172f04ef4a07e3aa5d35b7bc95/POLICELIGHTSGENERIC.jpg",
-   "summary": "He was subsequently arrested without incident. Police say no weapon was found on him."
+   "summary": "He was subsequently arrested without incident. Police say no weapon was found on him.",
+   "tried": 1,
+   "seen": "2026-12-27T21:17:16.755Z",
+   "direct": 1
   },
   {
    "id": "li-1jciulc",
@@ -3447,6 +3495,15 @@
    "seen": "2026-12-27T16:51:31.659Z"
   },
   {
+   "id": "li-ybbrzd",
+   "title": "Emergency Trackwork Continues To Disrupt Service On Multiple Lirr Branches",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUThuR3RKd3FmNFl0VGZid2lCNDFLdnVMUlVXQld6UGo4a1Z5bU5Ma2lteFY5RjZCbVF6WkR3WnpHWWVKenI2ZTlMMV9rdnV0czNRSm5jajNhQjlMd0lPMmpDbkNWZE5td2lGUU1RZk16amFMQTdpb3o5ZjZJaU9CYWlSV1NhSzBVQ0NXenJaRnZVTk9lNGo1NW56bTNMQ0g1NG5OTHVRSE1ZbUtxZVZWM0J0bEhaU1RaNG42dlVMMkVkbU51dGZCdl9BLUt2R1RnWFdvUQ?oc=5",
+   "date": "2026-12-27T15:45:53.000Z",
+   "source": "News12 | Long Island",
+   "domain": "longisland.news12.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "li-ghtvex",
    "title": "Nathaniel Woart, of Coram, charged in knifepoint robbery at McDonald's that was foiled by workers",
    "url": "https://www.newsday.com/long-island/crime/mcdonalds-coram-armed-robbery-rwl54mhb",
@@ -3513,70 +3570,6 @@
    "tried": 1,
    "image": "https://images-cf.news12static.com/3kqcuzntcg31/3SobJqlp9lDeXilgcyg2Mc/e4ca9fee3935fada44fd238270756cca/04ef91bb-41b5-47b9-b8ac-33c80f9dc1f8.jpg",
    "summary": "Suffolk County police say they received a 911 call reporting a body washed up on the shore around 3 p.m."
-  },
-  {
-   "id": "li-16z7uul",
-   "title": "Hauppauge's James Hagens scores in Bruins' victory over Islanders",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNTVk0cndtaUItV3JPcHFHNTJCQmZzQmlELVNkanF6Nm5JSTQybnU0eW8wWFlFQVVtOFNnUHZFWTNKRWxvUTg5c25MSmVBMWJLeFlhVlJqYzdwZVdqejNpb1M1UFJYQWtZYnlvV1B3WHhJaVU3M2ZLZ2FoZkxscl9fYm9pUXJtN05RdVZyazcxMWFQbWZmZ3U5VmlwQQ?oc=5",
-   "date": "2026-12-27T03:57:45.000Z",
-   "source": "Newsday",
-   "domain": "newsday.com",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "li-1c9mftk",
-   "title": "Car Crash Sparks House Fire Crews Battle Pool House Blaze In Montclair",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOUTBPelBrR281OVY3QXZWWEQ1UTQ2UWx0NkdwYVJoMFgySElmM0RqTktCdWxlYnpEMWlOMW1NeklmZi1yd0FLZDRzYXRvU1pDTzNfRW5kalpUNE53ckZ0azM1cHNCQ3N5TnhDYktraklvT2NOYklLbzI2aXNVdmZpd0RmMHJobzVFVFZ5Rko5WGR1eFZoOVlEbzNYZnNDZF9qX0hmdkZFWkUyWHhPdkxXQXVuU3prM21BNTM5VlhlR1pvb3BIeG9SNDE2bTFBekk?oc=5",
-   "date": "2026-12-27T03:15:28.000Z",
-   "source": "News12 | Long Island",
-   "domain": "longisland.news12.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "li-m26tgt",
-   "title": "The best LI Life photos of 2026",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVGZGdmQ1cVlOWGpzX19qekxLa1FNUWVJRXVMSUFkR3FKUmpJd3M4OWs0a0IzaWV5T1pEOU1wTnAteWR6YjAyb1N6TkoxMk5GUjBaeW52UzA4bV9vaUgxMnAxT0EwOVVnQzBhOVNiUmdhMzdVN1VDUERoUDJJQ3FrY29LQ0ZvNk90cWVMOQ?oc=5",
-   "date": "2026-12-27T03:11:16.000Z",
-   "source": "Newsday",
-   "domain": "newsday.com",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "li-14dbbec",
-   "title": "Heavy Police Presence Seen At American Dream",
-   "url": "https://longisland.news12.com/2026/12/26/heavy-police-presence-seen-at-american-dream/1zBiFdcu7Fp33jMiBRm539",
-   "date": "2026-12-27T03:02:13.000Z",
-   "source": "News12 | Long Island",
-   "domain": "longisland.news12.com",
-   "seen": "2026-12-27T09:55:50.842Z",
-   "direct": 1,
-   "tried": 1,
-   "image": "https://images-cf.news12static.com/3kqcuzntcg31/5RjNODdUxPOEnb3pwxxivG/9db71fd4ccdd351e33fccb72ecde6647/c26841b2-b2f4-4fe8-9e19-03efe02018eb.jpg",
-   "summary": "A heavy police presence and panicked shoppers have been reported at the mall in East Rutherford."
-  },
-  {
-   "id": "li-1yc5g1k",
-   "title": "Suffolk police recover man's body on Smith Point Beach",
-   "url": "https://www.newsday.com/long-island/suffolk/smith-point-beach-fire-island-daap7q8t",
-   "date": "2026-12-27T00:58:03.000Z",
-   "source": "Newsday",
-   "domain": "newsday.com",
-   "image": "https://cdn.newsday.com/ace/c:ZjJkNWQ1MjMtMWIyNC00:NDE4MGIyY2MtZWY0Mi00/landscape/1280",
-   "summary": "Suffolk detectives do not suspect foul play, according to a preliminary investigation.",
-   "tried": 1,
-   "seen": "2026-12-27T09:55:50.842Z",
-   "direct": 1
-  },
-  {
-   "id": "lipress-a192rg",
-   "title": "Going Places: Hyatt Regency San Francisco Embarcadero Masters High-Tech and High-Touch",
-   "url": "https://www.longislandpress.com/2026/12/26/going-places-hyatt-regency-san-francisco-embarcadero-masters-high-tech-and-high-touch/",
-   "date": "2026-12-26T23:25:35.000Z",
-   "source": "Long Island Press",
-   "domain": "longislandpress.com",
-   "image": "https://www.longislandpress.com/wp-content/uploads/2026/12/PXL_20261201_012318568e2-c-Karen-Rubin.jpg?w=384",
-   "summary": "By Karen Rubin, Travel Features Syndicate, goingplacesfarandnear.com I swipe my key card to open the door to my room at the Hyatt Regency San Francisco at the Embarcadero, the curtains automatically open, revealing a…",
-   "seen": "2026-12-26T23:27:15.523Z"
   }
  ],
  "tech": [
@@ -3584,7 +3577,7 @@
    "id": "tech-r3q4o4",
    "title": "The Verge (@verge)",
    "url": "https://link.theverge.com/click/34062550.3799/aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS92ZXJnZS8_dWVpZD05NTlkMjlkOGEyYzdiYjgwNTZmMTM2ZjZjZjRhYWMwNg/61d840cf16a2bd7b1a4e4287B95de1bff",
-   "date": "2026-12-29T02:45:13.000Z",
+   "date": "2026-12-29T10:30:16.000Z",
    "source": "Instagram",
    "domain": "link.theverge.com",
    "summary": "Welcome back to Instagram. Sign in to check out what your friends, family & interests have been capturing & sharing around the world.",
@@ -3593,23 +3586,71 @@
    "direct": 1
   },
   {
+   "id": "wired-13b3gok",
+   "title": "AT&T Review: Reliable Service, No Frills",
+   "url": "https://www.wired.com/review/att-wireless/",
+   "date": "2026-12-29T10:30:00.000Z",
+   "source": "Wired",
+   "domain": "wired.com",
+   "image": "https://media.wired.com/photos/6b2b0dbacf56bfa705b20d63/master/pass/GettyImages-2242271926.jpg",
+   "summary": "AT&T’s investment in its network has increased speeds and strengthened reliability, but it’s held back in other areas, like customer service and perceived value.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "wired-e17b0e",
+   "title": "The Worst Hacks of 2026",
+   "url": "https://www.wired.com/story/the-worst-hacks-of-2026/",
+   "date": "2026-12-29T10:00:00.000Z",
+   "source": "Wired",
+   "domain": "wired.com",
+   "image": "https://media.wired.com/photos/6b29a150161c0be9df5ea201/master/pass/Security_TheWorstHacks2026.gif",
+   "summary": "Secret AI agent breaches! US water utilities under attack! The fridges! Here are the biggest digital threats of the year.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "tech-1h9b4hm",
+   "title": "Citrix warns users to update credentials following security breach.",
+   "url": "https://www.theverge.com/tech/1063164/citrix-warns-users-to-update-credentials-following-security-breach",
+   "date": "2026-12-29T09:54:07.000Z",
+   "source": "The Verge",
+   "domain": "theverge.com",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
+   "summary": "The company disclosed that a hacker gained access to its Citrix Endpoint Management (CEM) cloud service on December 24th and copied customer data, including email addresses, mobile numbers, device details, tokens…"
+  },
+  {
+   "id": "tech-p9nq88",
+   "title": "Satya Nadella is wondering if AI is actually benefitting people.",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1063161/satya-nadella-is-wondering-if-ai-is-actually-benefitting-people",
+   "date": "2026-12-29T09:29:07.000Z",
+   "source": "The Verge",
+   "domain": "theverge.com",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STK178_Satya_Nadella_B.jpg?quality=90&strip=all&crop=0%2C9.9676601489831%2C100%2C80.064679702034&w=1200",
+   "summary": "The Microsoft CEO mused in a LinkedIn post whether we’re living in “the golden age of AI,” and in the words of historian Ada Palmer, considers if “a time that left us golden treasures was not necessarily a golden time…"
+  },
+  {
    "id": "tech-11044qm",
    "title": "Investigations deepen around Nvidia and Jensen Huang",
    "url": "https://www.theverge.com/ai-artificial-intelligence/1030422/nvidia-jensen-huang-ai-china-alice-huang",
-   "date": "2026-12-29T01:32:50.000Z",
+   "date": "2026-12-29T09:02:50.000Z",
    "source": "The Verge",
    "domain": "theverge.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/STKP210_JENSEN_HUANG_A.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
-   "summary": "Nvidia’s new CEO is the same as the old CEO."
+   "summary": "Nvidia’s new CEO is the same as the old CEO.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "tech-tup44m",
    "title": "- The Verge",
    "url": "https://www.theverge.com/auth/login?returnPath=%2Finternet-culture",
-   "date": "2026-12-29T00:57:04.000Z",
+   "date": "2026-12-29T08:27:04.000Z",
    "source": "The Verge",
    "domain": "theverge.com",
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2024/10/the_verge_social_share.png",
@@ -3619,17 +3660,57 @@
    "direct": 1
   },
   {
+   "id": "tech-etruwg",
+   "title": "- Ars Technica",
+   "url": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/?comments-page=1",
+   "date": "2026-12-29T07:35:42.000Z",
+   "source": "Ars Technica",
+   "domain": "arstechnica.com",
+   "seen": "2026-12-28T19:52:44.076Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2269291981-1024x648.jpg",
+   "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it."
+  },
+  {
+   "id": "tech-1il4hif",
+   "title": "- TechCrunch",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE80ZVdKN01aRmFTZi0zQ2U3TndIZk1FR1g0QV9nR1B5dVJxZlVwOHllNTZrWUh0OXU5TEhRUE0xR3RPM0VEZnRYeg?oc=5",
+   "date": "2026-12-29T06:33:36.000Z",
+   "source": "TechCrunch",
+   "domain": "techcrunch.com",
+   "seen": "2026-12-26T15:07:23.333Z"
+  },
+  {
    "id": "tech-4fxxla",
    "title": "- WIRED",
    "url": "https://www.wired.com/newsletter/exclusive/kernel-panic?sourceCode=Homepage",
-   "date": "2026-12-29T00:14:17.000Z",
+   "date": "2026-12-29T04:44:17.000Z",
    "source": "WIRED",
    "domain": "wired.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://media.wired.com/photos/69428788015120509d52d7f8/master/pass/WIRED-SubOnly-Social.jpg",
-   "summary": "WIRED's premium newsletters will showcase top-quality reporting and analysis, written by correspondents who are deeply sourced experts in their field."
+   "summary": "WIRED's premium newsletters will showcase top-quality reporting and analysis, written by correspondents who are deeply sourced experts in their field.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
+  },
+  {
+   "id": "tech-1u9odq2",
+   "title": "Report - Ars Technica",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zNHVpOXpybUt2SlF1cTI4WVlZR09jbjA3QWdLd3B1WEFDQUwydFRZSk5KQkJEc2JGRjIwLXRpVjFVQ2RnUk5qazIwQVBGdUlXZDhLQkVnSEVKekUyaWFIWA?oc=5",
+   "date": "2026-12-29T04:03:44.000Z",
+   "source": "Ars Technica",
+   "domain": "arstechnica.com",
+   "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "tech-1f2y3qe",
+   "title": "Sheena Vasani Profile and Activity - Page 135",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtSjNDREJJRGs4eXJRckRvRnFuYWZzWWl4N0hnWkU1cU1IaDBVZENNXzdTeDVXQ0g2eFhpUEduS09fWmtYZlZXbU5XRkxTQXAzXzh3dVdzdmpjN1NiNlVLMlRmT003cDZTZzBZ?oc=5",
+   "date": "2026-12-29T01:24:18.000Z",
+   "source": "The Verge",
+   "domain": "theverge.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "tech-lb3x4s",
@@ -3645,17 +3726,26 @@
    "direct": 1
   },
   {
+   "id": "tech-13z0up4",
+   "title": "Adobe",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1TSGE4UFJyZVhWZlhFQ1RDWE1jOXgyTS1kWEpJQWxGQ2Q2c3F3V2pnWlJUQlFUOURMQThaXzdGWWdFUHdDQjBUdUZSWTc2M3Y4VVFPZQ?oc=5",
+   "date": "2026-12-28T23:46:47.000Z",
+   "source": "The Verge",
+   "domain": "theverge.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "tech-52f1h8",
    "title": "Trump’s Cuban drone evidence hasn’t convinced these experts.",
    "url": "https://www.theverge.com/tech/1063131/trumps-cuban-drone-evidence-hasnt-convinced-these-experts",
    "date": "2026-12-28T23:42:04.000Z",
    "source": "The Verge",
    "domain": "theverge.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/17811f3e7ab2c6be.jpg?quality=90&strip=all&crop=0,14.107375238326,100,71.785249523348",
-   "summary": "The White House said an attack on Cuba was justified because its “offensive drone capabilities posed a serious national security threat,” releasing several photos and claiming there were others the public wouldn’t see."
+   "summary": "The White House said an attack on Cuba was justified because its “offensive drone capabilities posed a serious national security threat,” releasing several photos and claiming there were others the public wouldn’t see.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "techcrunch-638hn2",
@@ -3717,6 +3807,15 @@
    "seen": "2026-12-29T02:50:42.773Z"
   },
   {
+   "id": "tech-1oq2zgw",
+   "title": "Andrew Webster Profile and Activity - Page 672",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5UQWpmUmMxY0hTc1JoRzhzTnB5NTAza25sU2duZjlENnlwbzBSeDFaYW9IN3dYTHdOdURETXJKQXFjemtkdzZLdkxDUjR2bzZrR1V3TXV6LVpFNUZEdnJOQlZWaGZqTFFSYWh6MA?oc=5",
+   "date": "2026-12-28T20:49:15.000Z",
+   "source": "The Verge",
+   "domain": "theverge.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "techcrunch-mrkqqy",
    "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
    "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
@@ -3738,13 +3837,13 @@
    "seen": "2026-12-29T02:50:42.773Z"
   },
   {
-   "id": "tech-v0zelp",
-   "title": "- Ars Technica",
-   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1UT1hRZ1lHYWpKS1FfY280WEpTS2JsTVBLaXpYc0Y5NmVBSUNRMmhrakdocVdZMDN3V2RsNUhzdlZjQjdoLWRsOTlrODJNOHVQV0RQQnM2SQ?oc=5",
-   "date": "2026-12-28T20:04:35.000Z",
+   "id": "tech-1t1tcf0",
+   "title": "Recommendations - Migrate MS Access/Brother Label Printer --> MacOS",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPZm1XdmNQZHAxTXZocDBIUlNlUk1hRlo4alZNZmpFSVNKR3hXVU1aM0xmdkJQN0FNVnBvNmwzRjROeTVMSHFNQVVRTXYtdEdFODcyWThzQ3hDaDJ4TGN1QkYtSVBELWNDeXJfREtOa1pDQ1QwNXpQMjJXSlprLUowZkY0WERJRHlyc1FyOXBJOHp0VWJOUVNjV2kxaDFwLThrZlBOajNGaDEwQjhf?oc=5",
+   "date": "2026-12-28T20:02:34.000Z",
    "source": "Ars Technica",
    "domain": "arstechnica.com",
-   "seen": "2026-12-28T19:52:44.076Z"
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "techcrunch-ir25kt",
@@ -3780,6 +3879,15 @@
    "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2218237573-e1748973248871.jpg?resize=1200,1035",
    "tried": 1,
    "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
+   "id": "tech-14mx3cq",
+   "title": "AWS Builder Center: Stop studying cloud. Start building on it.",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQU3JJb3NtOElVR0hPX2h3bXVqSnplRktJSnhleGxXU2p3cmdTZkdXRDRqNUF3Mk54RDNkSS1GS19CUTQ1RFB0VVlaSHg2R19RcTcwZmdXcW9zWWg2ZnE2M25ZMXZiT0huS0JkTmZFYjlfVDJSVnVLTXNxd0lEUFlPY2JLWkhaTEo3elNrQTlBSlZJeFNyRnJZZWpxOXJOUnJjTTlldWRKR3N0WDVEVkZrWA?oc=5",
+   "date": "2026-12-28T19:08:14.000Z",
+   "source": "TechCrunch",
+   "domain": "techcrunch.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "tech-aaei1r",
@@ -3840,15 +3948,6 @@
    "image": "https://media.wired.com/photos/6b328292e0fbc6f7a7cbe48a/master/pass/GettyImages-2310987012.jpg",
    "summary": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
    "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "tech-1b3wwwe",
-   "title": "Report - Ars Technica",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lTWVBaXV3eFVjcVdTU3NLM191cEdNeF9uWFVSZkkzWnp0X2ZMY2hQbGtiQnZyekVXbHlnMGNNUUgwVXFSMy1tOHVZTWh0TmNnaFZyQnl2S2FGWlJwNjV4Zg?oc=5",
-   "date": "2026-12-28T16:49:59.000Z",
-   "source": "Ars Technica",
-   "domain": "arstechnica.com",
-   "seen": "2026-12-29T02:50:42.773Z"
   },
   {
    "id": "tech-1jpopzg",
@@ -4206,15 +4305,6 @@
    "seen": "2026-12-28T19:52:44.076Z"
   },
   {
-   "id": "tech-112uicb",
-   "title": "- TechCrunch",
-   "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5BZ2M3ODlNXy16VzNUMFU3aGdDalFtWGRnZXJDNEh3NFJrbGpmUzdvQVJpcnJ5SEhGZG9IRFdsX3puMzhQa0E?oc=5",
-   "date": "2026-12-28T05:43:08.000Z",
-   "source": "TechCrunch",
-   "domain": "techcrunch.com",
-   "seen": "2026-12-26T15:07:23.333Z"
-  },
-  {
    "id": "tech-tsmsh3",
    "title": "Outdoor Reviews",
    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBsMlZBZ1YyT2xiSEQ4M3RyMnZNMjRCT0pVNWlnNmJtdGY5ZWo3RU1oZ1hFQ2ZnOHRCRWM1azJ4dFY2d1FlUlROU3VaS0dUbWV0cnI5aldIS1dONEROb002Mk9tTVNUMF9WY3djczR3?oc=5",
@@ -4334,99 +4424,57 @@
    "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823",
    "tried": 1,
    "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "tech-1xo2tsy",
-   "title": "khalic - Ars Technica",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0MC1tRmZ0dl9sdVZRYWF1a3NqbDVPeHBGdlo0SF91N1pfdm9GMGx5bFNRaGFsSlNtWEUxOHZmb05uSVRJOXRWMDludng2al9PUUQ3dDVrMDBQRENhWjFSSTlB?oc=5",
-   "date": "2026-12-27T19:11:11.000Z",
-   "source": "Ars Technica",
-   "domain": "arstechnica.com",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "tech-11gxcso",
-   "title": "\"What Happened to Borland...?\" (YouTube vid)",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNVUM3MEVCZ0RxTmxEUDVwcGlmNy1wQ1NocHgyb2t6elJrRm5VQl9FbGEweHROY01yMFZGNlotMkkzazd0WTl5bnRSUTNwelVvWWtHSWlEeGoyaUI3ckIta1E1QmhmdHFNdlJDTUNxZ3VLRklkWlNkVGN6SnZHLTFYRjR1dFhhUTBjcjBHWC05S3I1Y1Z6NXA5VzBwdEY?oc=5",
-   "date": "2026-12-27T18:58:57.000Z",
-   "source": "Ars Technica",
-   "domain": "arstechnica.com",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "tech-1anegfc",
-   "title": "Archive - Wired.com",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBidXQ2QmEyMEJpSDNOWEdWYmNTTl9XcC1GVEhSQUlNTzlLSUs1anNzMTNpN0hDczRHNFRxMVNDWVFXUWRvSHFvTzc5N1Fsb3JXd1o3NXNyTzVNS0ZVUFE?oc=5",
-   "date": "2026-12-27T18:20:23.000Z",
-   "source": "WIRED",
-   "domain": "archive.wired.com",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "tech-oukmdo",
-   "title": "Promise me you won’t do ‘roids in 2027.",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPc1pfU2lHQnB4cllIdGlKTUxPejBuSXNYTEVjS2xOYl9mc1ZicTNrdE02RHRmODNyaWZreUw0enprMUNYYnJZSXdGdzJFNGxfVVJPb2tDUGtVaEFrdEw1MC1OSjNXZWp1UnlKeDZQYnU4ZTZKdHd3YnZ3LW9HWVRERGpEOA?oc=5",
-   "date": "2026-12-27T18:00:00.000Z",
-   "source": "The Verge",
-   "domain": "theverge.com",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "techcrunch-fslimu",
-   "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-   "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-   "date": "2026-12-27T17:18:49.000Z",
-   "source": "TechCrunch",
-   "domain": "techcrunch.com",
-   "summary": "Fewer than 25,000 customers were affected, said Vodafone, which operates the largest mobile phone network in the United Kingdom.",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "techcrunch-1jha5bs",
-   "title": "Asia-Pacific ends 2026 on high cyber alert",
-   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-   "date": "2026-12-27T17:00:00.000Z",
-   "source": "TechCrunch",
-   "domain": "techcrunch.com",
-   "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "tech-12up1ej",
-   "title": "Read the story - WIRED",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOREJZWEJ4VU40OGdVTTlJVlFOXzg5cmk1TWdybl9MamZjWXctd2NfcVNMVG5hNFV3ZTg3c25SWXFFYllGeVV6NUFDMlhBcGpiYkxaQlJZay1PaWZ3RnJQOF9PNjlYZFpleU5oQWJpV013YWhsc01FYldRYTd5VjNpcWk4dHluYWpYY0o4UzBZVQ?oc=5",
-   "date": "2026-12-27T16:30:00.000Z",
-   "source": "WIRED",
-   "domain": "wired.com",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "techcrunch-luxay0",
-   "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-   "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-   "date": "2026-12-27T16:00:00.000Z",
-   "source": "TechCrunch",
-   "domain": "techcrunch.com",
-   "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants.",
-   "image": "https://techcrunch.com/wp-content/uploads/2026/12/startup-ideas.png?resize=1200,600",
-   "tried": 1,
-   "seen": "2026-12-27T16:51:31.659Z"
-  },
-  {
-   "id": "tech-efy52r",
-   "title": "If you’re worried your TV is spying on you, get it off your network.",
-   "url": "https://www.theverge.com/tech/1059456/if-youre-worried-your-tv-is-spying-on-you-get-it-off-your-network",
-   "date": "2026-12-27T16:00:00.000Z",
-   "source": "The Verge",
-   "domain": "theverge.com",
-   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/01/verge-placeholder_f212b3.png?quality=90&strip=all&crop=0,0.13712291199202,100,99.725754176016",
-   "summary": "TV privacy and data collection has been in the news quite a bit the past few months, and research came out showing opting out can work with most brands.",
-   "tried": 1,
-   "seen": "2026-12-27T16:51:31.659Z",
-   "direct": 1
   }
  ],
  "markets": [
+  {
+   "id": "energy-agys3g",
+   "title": "Stock Movers: National Grid, Stand Chart., Stellantis",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORXUwLUxZTjN0bDNKek5JNHhmUVFsTjBZcXdVSmNFNnpQNkFrRGo5bVN5R1pMX3o3SURsTUg2MXRhdEZrTkoxb243OEdJeEFIUDdMeFo5WHpJN0pHV2xTU0tYbGNYSjJ6Yk55N1N0LTF1TkdhdVpmWVhTaWJtYjBfVHU4UG91cTVSQ2U3YjdoZ1ZnUHVraE5RLU5tczhJZzdlVjRxX0pjblI?oc=5",
+   "date": "2026-12-29T09:33:25.000Z",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "tag": "Energy",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "quantum-o2bud3",
+   "title": "Error-Correction Method Cuts Impact of Atom Loss in Quantum Computing Simulations",
+   "url": "https://thequantuminsider.com/2026/12/29/error-correction-method-cuts-impact-of-atom-loss-in-quantum-computing-simulations/",
+   "date": "2026-12-29T09:26:24.000Z",
+   "source": "The Quantum Insider",
+   "domain": "thequantuminsider.com",
+   "tag": "Quantum",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/Screenshot-2026-12-29-at-4.20.27-AM.png",
+   "summary": "Researchers developed an error-correction algorithm that reduced logical error rates by up to 78 times in neutral-atom quantum computers."
+  },
+  {
+   "id": "quantum-179njgs",
+   "title": "Atomic Physicist II at Technergetics (Rome, New York, United States)",
+   "url": "https://jobs.thequantuminsider.com/jobs/technergetics-atomic-physicist-ii.html",
+   "date": "2026-12-29T08:23:23.000Z",
+   "source": "The Quantum Insider",
+   "domain": "jobs.thequantuminsider.com",
+   "tag": "Quantum",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://jobs.thequantuminsider.com/assets/og-default.jpg",
+   "summary": "Atomic Physicist II at Technergetics, Rome, New York, United States. $85k to $115k. This role will perform research and development of cold atom and ion experiments for state-of-the-art quantum…"
+  },
+  {
+   "id": "robotics-p7w1ls",
+   "title": "Ant Unit Robbyant Raises $898 Million for Humanoid Expansion",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNUtTbTVXSHBRZHlrRmFJalFYRGFST2VzWGJpSzRVb1JxR0xMV3NxRXdQZUxybUxNRlVSNU9TVXpINVN6SFM4UTdPOVdhOU54Mk45RVcwcmlSTVNDRXJlM2p2QUFTQzhKOW8yaVBEQUloXzZpWVN4cEpEdkR0VExGQTVYVFQ3ZFBraXlaM3Y2RWlza1JhNUZweVpfSTRuX3A5ZjNocXk3bWZZUHJjUFVJ?oc=5",
+   "date": "2026-12-29T07:17:00.000Z",
+   "source": "Bloomberg",
+   "domain": "bloomberg.com",
+   "tag": "Robotics",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
   {
    "id": "quantum-1s7gzd6",
    "title": "Where Is Quantum Headed in 2027? We Asked the Experts",
@@ -4475,11 +4523,11 @@
    "source": "The Quantum Insider",
    "domain": "thequantuminsider.com",
    "tag": "Quantum",
-   "seen": "2026-12-28T19:52:44.076Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://thequantuminsider.com/wp-content/uploads/2026/12/2026-12-15_13-55.png",
-   "summary": "Fujitsu's Ellen Devereux outlines quantum computing predictions for 2027, covering distributed systems, logical qubits, infrastructure and business applications."
+   "summary": "Fujitsu's Ellen Devereux outlines quantum computing predictions for 2027, covering distributed systems, logical qubits, infrastructure and business applications.",
+   "tried": 1,
+   "seen": "2026-12-28T19:52:44.076Z",
+   "direct": 1
   },
   {
    "id": "quantum-ikkpyo",
@@ -4490,6 +4538,16 @@
    "domain": "bloomberg.com",
    "tag": "Quantum",
    "seen": "2026-12-28T08:47:48.989Z"
+  },
+  {
+   "id": "quantum-14ygn6t",
+   "title": "Director of Optical Systems at Quantinuum (Broomfield, Colorado, United States)",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNkw4TlRiOGVJX1Q1bEpmQjF4cndobnRqQWg3c3prRnBnbFV3V3puOGNzeGh6ajVfeGZ3Q3J6SDF4QkV5ZUowZ2VXWTVjNGQxaUhqTUxIMEhGcGM3RzVvYnkyYUthZkFqdkNaZjVia1hyVUhvaEJ6SHZOdi1JN3NVODdvYVcxWHdhd2hR?oc=5",
+   "date": "2026-12-27T11:24:00.000Z",
+   "source": "The Quantum Insider",
+   "domain": "jobs.thequantuminsider.com",
+   "tag": "Quantum",
+   "seen": "2026-12-27T16:51:31.659Z"
   },
   {
    "id": "quantum-1qft111",
@@ -4550,6 +4608,16 @@
    "seen": "2026-12-26T23:27:15.523Z"
   },
   {
+   "id": "energy-day603",
+   "title": "Uranium Royalty Corp. Company & People | UROY",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5zLVE2ZDNITFVhdU1wRWxFTGgxZE5aZWh2ektOc1I1cDRjWE55WXFFV0ZkellhaG5vVndBblZnQVlLQUN5NGdQamQyRTdfOXNRTzdCN2R1MVN1Y0hDRzQ2aTdMWnYtdmRranV2cDZINA?oc=5",
+   "date": "2026-12-24T21:52:00.000Z",
+   "source": "Barron's",
+   "domain": "barrons.com",
+   "tag": "Energy",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "quantum-1vhrgay",
    "title": "Quantum Battery Metals Corp",
    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFA5WUJranZIRURrcXczdHdBSGE3bWJXLUtZcGxteHBvQnVxQlV2dkg3M0lxOVZDakZ4d2d2enlRc1NoTW9nZjlYclk0YWJNTDBM?oc=5",
@@ -4606,94 +4674,55 @@
    "tried": 1,
    "seen": "2026-12-24T15:52:45.598Z",
    "direct": 1
-  },
-  {
-   "id": "energy-166v8o2",
-   "title": "Power Grid Corp. of India slides Thursday, still outperforms market",
-   "url": "https://www.marketwatch.com/story/power-grid-corp-of-india-slides-thursday-still-outperforms-market-a4b70503-2b6e46c9cfb9",
-   "date": "2026-12-24T10:33:00.000Z",
-   "source": "MarketWatch",
-   "domain": "marketwatch.com",
-   "tag": "Energy",
-   "tried": 1,
-   "seen": "2026-12-24T21:08:06.185Z",
-   "direct": 1
-  },
-  {
-   "id": "quantum-1bn6xhi",
-   "title": "Hon Hai Trapped-Ion Quantum Computing Laboratory",
-   "url": "https://app.thequantuminsider.com/relationship-explorer/d1651ee9-2ead-4cf7-8873-50bf25dbe756",
-   "date": "2026-12-24T08:05:04.000Z",
-   "source": "The Quantum Insider",
-   "domain": "app.thequantuminsider.com",
-   "tag": "Quantum",
-   "summary": "Market intelligence on the quantum technology industry",
-   "tried": 1,
-   "seen": "2026-12-25T08:44:38.726Z",
-   "direct": 1
-  },
-  {
-   "id": "quantum-14ygn6t",
-   "title": "Director of Optical Systems at Quantinuum (Broomfield, Colorado, United States)",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQNkw4TlRiOGVJX1Q1bEpmQjF4cndobnRqQWg3c3prRnBnbFV3V3puOGNzeGh6ajVfeGZ3Q3J6SDF4QkV5ZUowZ2VXWTVjNGQxaUhqTUxIMEhGcGM3RzVvYnkyYUthZkFqdkNaZjVia1hyVUhvaEJ6SHZOdi1JN3NVODdvYVcxWHdhd2hR?oc=5",
-   "date": "2026-12-24T08:00:00.000Z",
-   "source": "The Quantum Insider",
-   "domain": "jobs.thequantuminsider.com",
-   "tag": "Quantum",
-   "seen": "2026-12-27T16:51:31.659Z"
-  },
-  {
-   "id": "quantum-1qbtxpm",
-   "title": "PhD and early career",
-   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBMSHpXNjM1UV9ZaEZuNExmOGs2Ni1UcV9ULTV2VnVpOUhzTktueVVEVDBTVHNKUmhqLUNrSVNybGd5YlhOaXNqLWVTcF9RNjJYc2stV1RyNGh1VFBGYkszRDZn?oc=5",
-   "date": "2026-12-24T08:00:00.000Z",
-   "source": "The Quantum Insider",
-   "domain": "jobs.thequantuminsider.com",
-   "tag": "Quantum",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "quantum-1bgswvt",
-   "title": "Quantum Application Engineer at Classiq (Singapore)",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeEhFRmRmRDdUNUlyNWxTRTdGSVZjNk9vWmFzZC1zZk9kNUxTaGowVXhFTTNGRXlzeU9pWkgyWWNJUXpYc0xJN2JkQmcwd01NWnlqckpkUHNxbFhZS1JQS2VqQmRmMHpyYWVBLTlDQUM3OEVBNTk5MUxPWmNtZ0s3S3VseG1yM2pC?oc=5",
-   "date": "2026-12-24T08:00:00.000Z",
-   "source": "The Quantum Insider",
-   "domain": "jobs.thequantuminsider.com",
-   "tag": "Quantum",
-   "seen": "2026-12-27T21:17:16.755Z"
-  },
-  {
-   "id": "quantum-1v0eo0y",
-   "title": "Speculative Applications (Quantum Computing) at Equal1 (Dublin, Ireland)",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQZ3B5OHU3SDlaM3ljb05jeDdxQlYtQWd0SHhwUVJhM2FLXzd6V1EyRFN4OFVRSGJ3TUZyeW1RUkU5cUxDdDZpRnhMVDN4U00yenBfdHVvRzBkTWkwVS04ZXBJbXpiMXFiX0FVQ1U2akR4a1NpQ3RoMDJPek05Sjdwd1hvd1MwM015cE1BQTE0aHRWZDZCLXd3OV9n?oc=5",
-   "date": "2026-12-24T08:00:00.000Z",
-   "source": "The Quantum Insider",
-   "domain": "jobs.thequantuminsider.com",
-   "tag": "Quantum",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "robotics-axiy38",
-   "title": "Renesas and robotics startup Atom agree to develop humanoid robot chips",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNR3ozQmRMS0x6ay0xLWt6RFA0aFl5THB1a0VydTVxNDFZM1MxLUU5RnZQRkh1VFVwaENlei11OENSQ1cxNWhDNzNocmpHRndrXy1tb09TWXlDYjhOMUJ5UVlkTjdkRXBsYXdBcDFWa1VpNzMza1dtQS1DT192VFVlMlljU0RsOG5aZ19uU1BkMmJaNDVCV2xpb1VLN0dwWWV0WWZZaVJwYUhFN25yQ2hOMA?oc=5",
-   "date": "2026-12-24T07:28:00.000Z",
-   "source": "Reuters",
-   "domain": "reuters.com",
-   "tag": "Robotics",
-   "seen": "2026-12-24T15:52:45.598Z"
-  },
-  {
-   "id": "robotics-4cpfki",
-   "title": "Renesas to Develop Humanoid Chips With Robotics Startup Atom",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZXVqUHJXU3pGMUd1VmFIR1VxbWpfdGNjVXlsRUtpN0cxQ3JLS2p0R3lGam9xeENSNTFTM3ZmRGlVYk9ZR0Zwc0Vnc1ZDLUZGbWw4bzBOSmRyRGtIVzdPSlFqRGVNZTJFUFVDWUNhTGVBVzkzcHBuZk5GMklSTld0Z3dGR3o4Q1phUXJKU2VCZDBVNU5POEF0Nnk4TFJwVmFCVjBGaGRaY0ptWmlBQ0VxWg?oc=5",
-   "date": "2026-12-24T05:24:00.000Z",
-   "source": "Bloomberg",
-   "domain": "bloomberg.com",
-   "tag": "Robotics",
-   "seen": "2026-12-24T15:52:45.598Z"
   }
  ],
  "gaming": [
+  {
+   "id": "polygon-fmzx42",
+   "title": "Disney Is in Danger of Wasting One of Its Biggest TV Wins of 2026",
+   "url": "https://www.polygon.com/the-muppet-show-2026-special-reboot-announcement/",
+   "date": "2026-12-29T09:00:20.000Z",
+   "source": "Polygon",
+   "domain": "polygon.com",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/02/screen-shot-2026-02-03-at-3-34-53-pm.jpg",
+   "summary": "The Muppet Show special frokm February 2026 was a huge success, so why hasn't Disney greenlit a reboot yet?",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "polygon-176ckqg",
+   "title": "10 Best Science Fiction and Fantasy Movies of 2026, Ranked",
+   "url": "https://www.polygon.com/best-science-fiction-fantasy-movies-2026/",
+   "date": "2026-12-29T09:00:20.000Z",
+   "source": "Polygon",
+   "domain": "polygon.com",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/08/the-odyssey-odysseus-athena.jpg",
+   "summary": "Genre epics and superhero films broke box office records this year",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "mygames-19kp8u9",
+   "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+   "url": "https://sea.ign.com/grand-theft-auto-vi-rumored-title/253804/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+   "date": "2026-12-29T05:29:00.000Z",
+   "source": "IGN Southeast Asia",
+   "domain": "sea.ign.com",
+   "tag": "Your games",
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://sm.ign.com/t/ign_ap/news/a/actor-sues/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for_xw86.1200.jpg"
+  },
+  {
+   "id": "polygon-1eevxbu",
+   "title": "D&D’s 2026 Releases Review: The Promise and Problems of 5.5e’s New Era",
+   "url": "https://www.polygon.com/dnd-dungeons-dragons-2026-releases-review-new-era/",
+   "date": "2026-12-29T04:00:20.000Z",
+   "source": "Polygon",
+   "domain": "polygon.com",
+   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/2026/10/dungeons-dragons-world-of-warcraft-bronze-dragons.jpg",
+   "summary": "2026 was a turning point for D&D's 5.5 edition, with a new release model and books highlighting both the game's strengths and issues.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
   {
    "id": "games-1g3o9r5",
    "title": "Red Brick Codes",
@@ -4721,20 +4750,13 @@
   {
    "id": "games-1c2kbdy",
    "title": "All Super Brick Locations",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5qRDFFWnZaNGZjb2E4NWdaSW5iYTRkM05EZmt4V3Nra1JnSllyWUg1UTdKTHA4bm1DWHB4YVhKTG4td3BxTzc0Mk8tWVI4OVAyUmZRczFIM3g1U1EtaFl0eXEwZWpVcm5pM3hmM3JsQzRkazVfaEZHOG9PdDQ?oc=5",
+   "url": "https://www.ign.com/wikis/lego-city-undercover/All_Super_Brick_Locations",
    "date": "2026-12-29T00:12:00.000Z",
    "source": "IGN",
    "domain": "ign.com",
-   "seen": "2026-12-29T02:50:42.773Z"
-  },
-  {
-   "id": "games-vs2y8p",
-   "title": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPXzU3cEE2T05LLWxmNkxEUzQtRlJRUUxNOWF3blk2aXY2MXIwWlpTTVAwTV82U2pLcFp2d1gzR2JLaXRxQ0xrMEpwRENiSWN5MURRYktkd0NSRl9MNlJzN0llejhwOFFmZnhBRGJIMzYyS0JsejVoRTdLTVdwOG9wV2JiUW1JVDRXRUJ5X09Ddm9CcUNMancxV0hkb1dPX1ZYaG5SWW9kSzBVaUxpaFBWRg?oc=5",
-   "date": "2026-12-29T00:03:00.000Z",
-   "source": "IGN",
-   "domain": "ign.com",
-   "seen": "2026-12-29T02:50:42.773Z"
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1,
+   "tried": 1
   },
   {
    "id": "polygon-18q8bjw",
@@ -5326,35 +5348,6 @@
    "source": "IGN",
    "domain": "ign.com",
    "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "polygon-7q8z1h",
-   "title": "PlayStation Quietly Changes Privacy Policy, and Your Data Can Now Train AI",
-   "url": "https://www.polygon.com/playstation-privacy-policy-ai-training-person-info/",
-   "date": "2026-12-28T17:20:11.000Z",
-   "source": "Polygon",
-   "domain": "polygon.com",
-   "image": "https://static0.polygonimages.com/wordpress/wp-content/uploads/chorus/uploads/chorus_asset/file/24674044/playstation_showcase_may_2023_logo.jpg",
-   "summary": "Sony's new privacy policy adds disclosure that PlayStation Account holders' personal information can be used to train AI.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "games-c3vir0",
-   "title": "Stitchmas Event Guide",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5ESWZtQ2NKSUpIblRGVzdiYWlrOVUtamlrYjAzU0M1VUItRFRhZmRUc092Ukl5UmQ2UHlsaHZDYzRCam9sWGh2NndyUzRPcWNuS092THZSR3VEZnhpM0xEUzlSU2RXMVRZeTFNajlrX3Jpb0ZMX0htNUxJUkc?oc=5",
-   "date": "2026-12-28T17:19:15.000Z",
-   "source": "IGN",
-   "domain": "ign.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "games-17ixzs2",
-   "title": "Anime Pixel Legends Codes (December 2026) - Anime Pixel Legends [Roblox] Guide",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQRkF3cXFoeVJNdU9tb3I5VUpvU0p1MHpUTGhGMkQyYmYyaGc0VklibVdUUzRYNTh2alg0Z211OURGTS1ZdVpJUXpHbEhJekZmWGhoNm1xQ216LWtKcEpReGV6R1l4VkNGMVRpN1k2NUw4VXRLeDNOTG1HekZUZFpzOUJxdDc?oc=5",
-   "date": "2026-12-28T17:04:25.000Z",
-   "source": "IGN",
-   "domain": "ign.com",
-   "seen": "2026-12-27T09:55:50.842Z"
   }
  ],
  "marvel": [
@@ -5807,6 +5800,149 @@
  ],
  "pop": [
   {
+   "id": "variety-k9zdqv",
+   "title": "Macaulay Culkin Says He and Catherine O’Hara Had ‘Lost Track’ of Each Other Before His Walk of Fame Ceremony, But They Began ‘Talking About Doing Some Stuff Together’",
+   "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/",
+   "date": "2026-12-29T10:20:20.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "image": "https://variety.com/wp-content/uploads/2026/12/Macaulay-Culkin-Honored-with-Star-on-The-Hollywood-Walk-of-Fame-1000.jpg",
+   "summary": "At Macaulay Culkin’s Walk of Fame ceremony in December 2023, Catherine O’Hara delivered an emotional speech praising her “Home Alone” co-star.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-1uimzlc",
+   "title": "Macaulay Culkin on Catherine O'Hara Reunion at Walk of Fame Ceremony",
+   "url": "https://variety.com/2026/film/news/macaulay-culkin-catherine-ohara-home-alone-reunion-1236985450/",
+   "date": "2026-12-29T10:20:00.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://variety.com/wp-content/uploads/2026/12/Macaulay-Culkin-Honored-with-Star-on-The-Hollywood-Walk-of-Fame-1000.jpg?w=1000&h=563&crop=1",
+   "summary": "Macaulay Culkin says he and Home Alone mum Catherine O'Hara had lost track of each other for 10 years, but began discussing working together again"
+  },
+  {
+   "id": "variety-1kcydip",
+   "title": "Adam Schiff Vows to Bring Back Hollywood Tax Credit Bill in 2027",
+   "url": "https://variety.com/2026/film/news/adam-schiff-hollywood-tax-credit-2027-1236984855/",
+   "date": "2026-12-29T10:00:00.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "image": "https://variety.com/wp-content/uploads/2026/10/Adam-Schiff-Film-TV-Revitalization-Act.jpg",
+   "summary": "Congress closed out 2026 without taking up a multibillion-dollar incentive for U.S. film and TV production. But Sen. Adam Schiff said Tuesday that the effort will resume in 2027.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "thr-1whgi8k",
+   "title": "The Push for a Federal Film and TV Tax Credit Will Resume in 2027, Vows Adam Schiff",
+   "url": "https://www.hollywoodreporter.com/business/business-news/sen-adam-schiff-federal-film-tv-tax-credit-push-continue-1236786518/",
+   "date": "2026-12-29T10:00:00.000Z",
+   "source": "The Hollywood Reporter",
+   "domain": "hollywoodreporter.com",
+   "summary": "\"We will be back at it in January,” the California lawmaker promised ahead of a Democrat majority taking control of Congress in 2027.",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "tried": 1,
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/GettyImages-2309840403-1.jpg?crop=0px%2C0px%2C4001px%2C2241px&resize=1440%2C810"
+  },
+  {
+   "id": "variety-ilym32",
+   "title": "Lucas Wong, Ning Chang and Tsao Jui-yuan on ‘A Time,’ a Boy Frozen at 18 and the Friends Who Grow Old Without Him",
+   "url": "https://variety.com/2026/tv/news/lucas-wong-ning-chang-tsao-jui-yuan-a-time-1236985440/",
+   "date": "2026-12-29T07:58:03.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "image": "https://variety.com/wp-content/uploads/2026/12/A-Time.jpg",
+   "summary": "The boy Lucas Wong plays in “A Time” is 18, adored by everyone around him and about to dive into a swimming pool with no water in it. He will spend the next four decades in a coma.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-1j0x8r",
+   "title": "Lucas Wong, Ning Chang, Tsao Jui-yuan on 'A Time'",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPa013YjBtaDFBT3BYMGRtaTVPdWhBVFRJdjhXTmRsRW84Tjc5dGU5WEZ0NGhBX1ZrZXZJVkdlQjBjUmYyTVFKVFBFd0JRbGN2Y3ZCWUtKTVI2N0drbjdidm94bEhITjU2d0h4MU5WMm4zQ05DelU0UmUtdHIxcnBENlhWWDI2Tm1MSEFiNGVRdDc?oc=5",
+   "date": "2026-12-29T07:58:00.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "variety-fjhuur",
+   "title": "‘XO, Kitty’ Star Anna Cathcart Reacts to Netflix Series Cancellation: ‘A Corner of My Heart Will Always Have an XO Engraved on It’",
+   "url": "https://variety.com/2026/tv/news/xo-kitty-anna-cathcart-reacts-netflix-series-cancellation-1236985429/",
+   "date": "2026-12-29T05:48:43.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "image": "https://variety.com/wp-content/uploads/2026/02/XO_Kitty_n_S3_E2_00_09_55_21R.jpg",
+   "summary": "Anna Cathcart is reacting to the cancellation of the Netflix series “XO, Kitty” after three seasons.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-k0dsej",
+   "title": "'XO, Kitty' Star Anna Cathcart Reacts to Netflix Series Cancellation",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPNThKU3VwQ2kxeGRia3MzOTVsbng0VFR1eWF5MnBMZ2FLZDl1SU1DMGJ6NGg1OXVMNWZBUGNaWnZ5bTE1UElNc0FQeEFfQ1NlOEExTnl1NUFHSkFLSURQTUJZOXRxZ3N1TWhFNlZMX1FWZDZSZlRRNHFtN1BCMlFFamRoZ1pmNFRaajZiSVh5UHZ5M1VCdHdWOWtQa1FjM05tLWYxZA?oc=5",
+   "date": "2026-12-29T05:48:00.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-1hitvyj",
+   "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ Premiere",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUVZzMU9EUTVlUFd4UjE2VnRpcUJaVHNCMDJ1N3JfVTEzUDdpaHZsdUlOUlpJRGNIYl9iM0xUYy1lZ2dFWm9BTjUzSS12QnRPQ1NVY0FXRzY0eGozWEU1VEpCek9LMHhIcm5DdWZLbmhGclBrSDVtWEtWMWNZTXN5a3IzUVAtSjUtRkRySXpaYm5lcEktVlFYUmlaWEpuMXc?oc=5",
+   "date": "2026-12-29T05:19:17.000Z",
+   "source": "Variety Australia",
+   "domain": "au.variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-11i39qp",
+   "title": "Page 219 - Entertainment news, film reviews, awards, film festivals, box office, entertainment industry conferences",
+   "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zSVVIR0lhMTZTczVKUXg2UTBYLUdhbDM4V3NUN0VwUzctb1M4N1A0UlhGaXJoVnlpVWllNElXdUQ2YjFMWWU4SDNXN1dhamVhaEx0YjRHMks?oc=5",
+   "date": "2026-12-29T04:35:39.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "variety-1fcc1u3",
+   "title": "New ‘Star Wars’ Boss Dave Filoni Rejects Claim He’s Recycling Characters, Says He ‘Never Thought’ of ‘Ahsoka’ as ‘Rebels’ Season 5: ‘It’s Just So Separate’",
+   "url": "https://variety.com/2026/tv/news/star-wars-boss-dave-filoni-characters-ahsoka-rebels-1236985418/",
+   "date": "2026-12-29T04:16:15.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "image": "https://variety.com/wp-content/uploads/2026/08/ahsoka.jpg",
+   "summary": "Dave Filoni, Lucasfilm’s president and chief creative officer, is pushing back on claims that he’s recycling the same “Star Wars” characters across the franchise’s projects.",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-cubdei",
+   "title": "'Star Wars' Boss Not Recycling Characters, Says 'Ahsoka' Isn't 'Rebels'",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeFVOcFVUQUZlbnoxenlUOUZOT0ozMy1wNGpBdmhTOVZSbXdjLWNpbXpOdDZGRXpreEVRUG85am5hNXpiRVVNWFhNSkZOTDZrdjd3bGRVSldBMkw2MC1PLVZ6VXlRUXh6LXJ4THY5Sm81WWNaSzhfV1dPZUE0NEdZTllfN2NpWllyanBuMGVMdGNyTnRhNXk2aklGXzQ?oc=5",
+   "date": "2026-12-29T04:16:00.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-1r9vcpa",
+   "title": "flickerfest 2027",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1RNDdrejJ0dlZleDhRNjE4N2tVbFpCUWxNOXNGRTdTTFVidERxTUdyY21TZGFYSV9uZ3FTelkwd2VFTWFQTlpxQ0VMeFBRc1p4V3IxeQ?oc=5",
+   "date": "2026-12-29T03:27:19.000Z",
+   "source": "Variety Australia",
+   "domain": "au.variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-o3yji",
+   "title": "The 5 most unhinged moments from Andy Cohen and Anderson Cooper’s New Year’s Eve specials",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxONWtMR0VEVllGUU1CRzhndkZSWW9VTm4xMUE4czM4N3VlVDdGa1JoUnRYYTk5ZzNrWGpzNVdEV05ZRmlhcTM2aHFpSVRVLXRXV2taS1M2ZWItbWNiVXpKall6dE5mZjJzZHJoSzBIamQxMTZoQWFJOXVWNndqRWFqZDI1cVZkckZzYXd0X2V3UWFENFNfdmtNV0xfeFZYQQ?oc=5",
+   "date": "2026-12-29T03:02:27.000Z",
+   "source": "Entertainment Weekly",
+   "domain": "ew.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "thr-bf2qcn",
    "title": "THR’s Most Anticipated Books of 2027",
    "url": "https://www.hollywoodreporter.com/lifestyle/arts/most-anticipated-books-2027-1236780395/",
@@ -5814,9 +5950,36 @@
    "source": "The Hollywood Reporter",
    "domain": "hollywoodreporter.com",
    "summary": "Novels from big literary stars, a (hopefully) bombshell industry memoir and essay collections abound.",
-   "seen": "2026-12-29T02:50:42.773Z",
+   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/2026_books2027_Image_v1.jpg?w=1440&h=810&crop=1",
    "tried": 1,
-   "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/2026_books2027_Image_v1.jpg?w=1440&h=810&crop=1"
+   "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "pop-5hwz9p",
+   "title": "Zac Brown’s ex-wife Kelly Yazdi reacts after singer’s split from Kendra Scott: ‘Karma comes back around’",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS24wZ1VoRUUzZ1pfUV8zRm83ODFKNmE1RnBmT1RsNjNtbzMyay1ndWZjNTRqbnFQSkV3bF9LUXBwUjhPbEhKNnZ6ZThSa2J1UnpYU1VMRFNBQWxlRko3NGM5ck5LcXlEaWljLXlYSjA2UllzTmhSMVpxY1gyd3pnZmxyWTFxN3otcnJhb0R3?oc=5",
+   "date": "2026-12-29T02:15:36.000Z",
+   "source": "Entertainment Weekly",
+   "domain": "ew.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-4xchrz",
+   "title": "Below Deck Recap: Going to Pieces",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONHJYMDVIb1BDTm1uSDk0TDFMQnk3ZldYMFdyWEJNUllESGxzTXdBWmtIWVlscjY1RmdMSDBYajFIZ2FmQ2piT1dteTIxdVhvelRkbTl4em5IdHRTelZ2RVZfVlg0NTdHV1FjUUpxQ2N0N1I2RFltSGJoM21UZHljQzNqWW5nODQ?oc=5",
+   "date": "2026-12-29T02:00:11.000Z",
+   "source": "Vulture",
+   "domain": "vulture.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-4zn673",
+   "title": "You’re Breaking Records, Harry",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeXZQNS1oYjFKMUNuVmlGZXliWk51ZUwwYTJkeFQtdkNhaGR4X1VwSUx2N0pYeVF0dUtIMWFNS0p5Y2hudUU3MDJaWXpBdUlvdXRNcFphZjRnN2VEVkhndW1xNjdnQlUyY0l5YjNkZjZLMk9KcE00dUR4V2RnazJrS2hoZUVseEU?oc=5",
+   "date": "2026-12-29T01:58:49.000Z",
+   "source": "Vulture",
+   "domain": "vulture.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "variety-jzhsy9",
@@ -5836,11 +5999,11 @@
    "date": "2026-12-29T01:33:00.000Z",
    "source": "Variety",
    "domain": "variety.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
    "image": "https://variety.com/wp-content/uploads/2026/12/CinemaCon-2026-Paramount-Pictures-Invites-you-to-an-Exclusive-Presentation-Highlighting-its-Upcoming-Slate-1000.jpg?w=1000&h=563&crop=1",
-   "summary": "David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas."
+   "summary": "David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
   },
   {
    "id": "variety-16quwj3",
@@ -5852,6 +6015,15 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/MixCollage-28-Dec-2026-06-53-PM-8297.jpg",
    "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has confirmed.",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "pop-1gaapsc",
+   "title": "Tanya Fedak",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE82N2F5dVNNNUYxSnhkUXlwUFJ0alZrMnZ2UHZaT3ZsdWdvZmQyRU9GVWVaLUJxX2l5ZnlvQnA1ZTR1R1d2N2hHdDl6OE1mTUExeWNxaW5TblpuSkE?oc=5",
+   "date": "2026-12-29T01:15:22.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "pop-b3g3aq",
@@ -5872,6 +6044,15 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/Hells-Ravine.jpg",
    "summary": "“Hell’s Ravine,” a Portuguese comedy about a glam-rock band betting everything on one big music video, has been boarded for international sales by Hong Kong-based Cappu Films.",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "pop-102qo39",
+   "title": "Matthew McConaughey has a special message for his son Livingston on his 14th birthday",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUmRxNnh6YXBCZ09SQlk1NnJhX0JGeFZyZmU2Nl95UDc5Nmd1YzZLUktNX3RfVVNvbnJMVGxaRFNaRFY4TmpmeDRCUzNLa05sY0VwWG9NRWtnUGNnYlhBeDBoMTZhZUJYcWg5eEJ5MWxpUEVGYzZrWVV5dHpQZkpFSUtJXzNmaDRzWHJv?oc=5",
+   "date": "2026-12-29T00:52:28.000Z",
+   "source": "Entertainment Weekly",
+   "domain": "ew.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "thr-z6lvzy",
@@ -5905,7 +6086,7 @@
   },
   {
    "id": "pop-1s6am2s",
-   "title": "Netflix alters apparent AI shot in David Fincher’s Cliff Booth movie after criticism",
+   "title": "Netflix alters controversial apparent AI shot in David Fincher’s ‘Cliff Booth’ movie",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazI5Qmd5R2lqaHYzOXVYcUNKb1BkNGMxRVE4VS1NRDdKM3JjcUJxa3AzdXpnUU9GOTBTcXFwWEt6X180LUFxVC01djg4cWVma3JqTkc0dThGYUxVb2hFN2ZjXzl1TmtYQ2FIWDkwalVsZXpoRC1oYmpCQVlBY1lKdVE0SkU4blp3TlJHV0Q2SkhleHMx?oc=5",
    "date": "2026-12-28T23:57:30.000Z",
    "source": "Entertainment Weekly",
@@ -5922,6 +6103,15 @@
    "image": "https://variety.com/wp-content/uploads/2026/12/GettyImages-81652495.jpg",
    "summary": "Craig Baldwin, the influential collage and experimental filmmaker, died Sunday in San Francisco after a battle with throat cancer. He was 74.",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "pop-15jubu0",
+   "title": "Violent Soho",
+   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5xemo5aFRVTklnb2dUOHlsUXdJM0o4d3FaTXVzbS1mdWZ1VlE2VXVOSVRKT3Zia080cnhpMTNPOFBFcUtNYndpVFN3VHdZOVE?oc=5",
+   "date": "2026-12-28T23:27:07.000Z",
+   "source": "Variety Australia",
+   "domain": "au.variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "pop-dfuyxg",
@@ -5969,6 +6159,15 @@
    "source": "Vulture",
    "domain": "vulture.com",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "pop-1vn85xj",
+   "title": "Robert Wagner marks 69th anniversary of first wedding to Natalie Wood: ‘More than love’",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxORDZKR1g3RFNETFB5WThMeEtRWDdiUjJtaTNjUExYclBqYzVhQ19pNXhodkZ6WW5CaU9CdGhaMGxYQ2pZcS1ac1VLX0FxdW9GRFpGZmFPaktJeE5paTdDbGxPeGpuNVB1TVNGM0U5QS14MjJJeDlsTXJVVV9KMmRwZGl6akhsdDFF?oc=5",
+   "date": "2026-12-28T22:38:48.000Z",
+   "source": "Entertainment Weekly",
+   "domain": "ew.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "thr-z6iqhz",
@@ -6087,6 +6286,15 @@
    "seen": "2026-12-29T02:50:42.773Z"
   },
   {
+   "id": "pop-15qnyk9",
+   "title": "2026 – Page 190",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE44bnBITVVBd0Y5Uks5SmdLVkxKVjEwTnc3c1RDWDFTVkNPWExxN0NJSHRjNk9OTUVodXFNTTFHUGtpOEN4WmxJNXBR?oc=5",
+   "date": "2026-12-28T20:31:54.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "pop-tw79c",
    "title": "‘Harry Potter’ Premiere Sets Global Ratings Record for HBO Max",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMUZQZjRXQlVPUFBpVkhjcXhQcm9URW9LOEJxcFBZQ2VNc0VFTkdFSkdXSF9pbXZzMFdzQWtmSVpuUnpjdS1DSkdhMzBzdUlzU2ljUmxvay1GQzBpSUhPRWJKU3ZXMjN6VUFEZEhNUzc2X1ZzbHVYTHlMZnV5Y1g4U19RekExdEswSkd1OVBnalBXd19tT1pnc0NR?oc=5",
@@ -6116,6 +6324,15 @@
    "seen": "2026-12-29T02:50:42.773Z"
   },
   {
+   "id": "pop-kogrli",
+   "title": "Zac Brown and Kendra Scott split after 7 months of marriage",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4zSUdVa20tejMxTUNrY1BMZ3BPSzM2VXNxRHRzMHFxdWljZWRTSkNiMHRndDVtWGRSUXJkMEd0NkQ0dHA4RGwwLWxVdWpwR3Jod3I4WHhZNUQtRGpZVjA5VTBwWjBhNjAwUUFJZXRwVEdJVUhjSFR2aE1B?oc=5",
+   "date": "2026-12-28T20:12:10.000Z",
+   "source": "Entertainment Weekly",
+   "domain": "ew.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "variety-yrggqg",
    "title": "‘Harry Potter’ HBO Series Hits a Record 46.8 Million Global Viewers in Three Days",
    "url": "https://variety.com/2026/tv/news/harry-potter-hbo-premiere-ratings-1236985154/",
@@ -6128,12 +6345,21 @@
   },
   {
    "id": "pop-o48ctx",
-   "title": "Justin Timberlake thinks it’s ‘unfair’ people say ‘Cry Me a River’ changed ‘everything’ for Britney Spears",
+   "title": "Justin Timberlake says it’s ‘unfair’ to blame ‘Cry Me a River’ for changing ‘everything’ for Britney Spears",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTFZ1UkQ1aVFpZ1ZEb0w5ak04SVBWdy1BVnI4dllpQXdObk1OTUc5UUF6ZHptY2FIYW5FQUdzclVlWkhsaklJdHdBSTZOSzV2R3BYRnBPbGEya1M3S2QtX3BGTUdjQktTMlBPQkpteTJxcXYxNTdfajVLak80ZWRlOVg3d29wNTBqbjZJUmZLZFFSSFRV?oc=5",
    "date": "2026-12-28T20:00:00.000Z",
    "source": "Entertainment Weekly",
    "domain": "ew.com",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "pop-szyudv",
+   "title": "2026 – Page 230",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1DYWJOdWxpX0RteXctbG5ETVAyOWdTclhyQTlCUHZiRVptVzZvYmxfUWsxLTA1eHJrcmtVWWxOSVVJQzFIbkxCTUxB?oc=5",
+   "date": "2026-12-28T19:49:51.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "pop-18uel3q",
@@ -6185,6 +6411,24 @@
    "tried": 1,
    "seen": "2026-12-28T19:52:44.076Z",
    "direct": 1
+  },
+  {
+   "id": "pop-glxv71",
+   "title": "Page 1198 of 1198 - The Business of Entertainment",
+   "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1NckM0U29MN2xXSGs3TUpEZGdwQU9OOHV3NWpXYlFLMlVDdGw5V1pCT3g1T2t4YkM3cFVkNkRnamw5a0prWVU0Tg?oc=5",
+   "date": "2026-12-28T19:12:20.000Z",
+   "source": "Variety Australia",
+   "domain": "au.variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "pop-1f4hoxg",
+   "title": "Payton Turkeltaub",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1YWt2QXhERnJhelQ1djFwV1Z4TlE2YnVXVnFkM2M3c002c0xnWkxZVjZnaU01TzRkTmVEQVJiNkI2Q1dYbzZrZUVLN0N5MmNpckVVU0YyQUowVmc?oc=5",
+   "date": "2026-12-28T18:57:59.000Z",
+   "source": "Variety",
+   "domain": "variety.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "thr-12moarf",
@@ -6246,257 +6490,87 @@
    "domain": "hollywoodreporter.com",
    "summary": "Her résumé also included ‘Adventures of Superman,’ two ‘Star Trek’ series, daytime soaps and work for the Interact Theatre Company.",
    "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "thr-1tu4hxq",
-   "title": "HBO’s ‘Harry Potter’ Audience Score Surges After Apparent Review Bombing",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/hbo-harry-potter-audience-score-reviews-1236786383/",
-   "date": "2026-12-28T18:15:36.000Z",
-   "source": "The Hollywood Reporter",
-   "domain": "hollywoodreporter.com",
-   "summary": "HBO's 'Harry Potter' audience scores rises to match the 2001 film, while the premiere draws biggest U.K. ratings since 'Game of Thrones' finale.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-513hcj",
-   "title": "Camryn Manheim reveals 110-pound weight loss from GLP-1",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjaWt5Qno3b2pNWGE4TURlUUtUMXJieWh0djBxMG9kQnkxc3N4R3RUNTBiTEMzMEk4ZElTREpSYkF6eHdUWGYzaTlJOEpCRnVGODhoWkMtcDEyUjBkNUpiS3U2eEZrcWo2WTdZcUhDY2QtaGhl?oc=5",
-   "date": "2026-12-28T18:14:18.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-16nwtes",
-   "title": "Ultimate Awards Guide La Bola Negra",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1QalpiRmNXV1REalpqNk56dWdqeUFNRWVTbFZQUVVVcXBmMGFNaEZYXzB3VkI0NU5pZ3ZzRm56em1GRjZqTmhYTGZ4NEJXOHQwWS1BN1oybkVEMnVYWGdvX1YwLVAwQ3ZuYXlvbjF3NnE?oc=5",
-   "date": "2026-12-28T18:14:09.000Z",
-   "source": "Variety",
-   "domain": "variety.com",
-   "seen": "2026-12-29T02:50:42.773Z"
-  },
-  {
-   "id": "pop-efjgwo",
-   "title": "The 25 best werewolf movies of all time, ranked",
-   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAzTzZIek5sRkhRN1p2OFp6ZXNrR3ptSTdEMjAwMHVvbU9Zdzl4bmV6SXBDN0d5RTBGY0VzZ0hsblVXWmQ0MXpYNHM0OFBGb2RYSG9NZ0xPdUpSam9zamRnQU1GMzU4RHcxdUZTV3lSQjQ?oc=5",
-   "date": "2026-12-28T18:10:55.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "variety-m30t1l",
-   "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
-   "url": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/",
-   "date": "2026-12-28T18:00:00.000Z",
-   "source": "Variety",
-   "domain": "variety.com",
-   "image": "https://variety.com/wp-content/uploads/2026/12/NUP_209611_00893_RF.jpg",
-   "summary": "Peacock is set to unearth a second season of the Amy Poehler comedy “Dig.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "thr-v6i4fh",
-   "title": "‘Dig’ Unearths Second Season Renewal at Peacock",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/dig-renewed-season-2-peacock-1236786368/",
-   "date": "2026-12-28T18:00:00.000Z",
-   "source": "The Hollywood Reporter",
-   "domain": "hollywoodreporter.com",
-   "summary": "Amy Poehler stars in and co-created the comedy series set at an archaeological site.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-1azlw6f",
-   "title": "Reese Witherspoon brought her newborn daughter to ‘Friends’ set: ‘We hear you have a baby’",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTDNXX1hKVGFJb0ItNEd1eDVGZ2pwMkR0ZldEVEdpZ0NoTWNyQ21ZYXBQcWRHcHplT3Y4U280X2ZlcDM0d2ZRQnhza0lJS25obWhGdU96NlBwbVlsRnpxMkZNbXBrS01zQjVuOWk2TXlaZHVHeGtsbE5PZDBrVUl6cXBjc2RBaWRFYlBmR0FR?oc=5",
-   "date": "2026-12-28T18:00:00.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "thr-bag0s2",
-   "title": "‘One Night in Idaho’ Season 2 Wasn’t Supposed to Happen — Not Now at Least",
-   "url": "https://www.hollywoodreporter.com/tv/tv-news/one-night-in-idaho-season-2-catching-a-killer-interview-1236782224/",
-   "date": "2026-12-28T17:45:00.000Z",
-   "source": "The Hollywood Reporter",
-   "domain": "hollywoodreporter.com",
-   "summary": "The Hollywood Reporter grabbed 'One Night in Idaho: Catching a Killer' director Matthew Galkin, showrunner Katie A. King and producer James Patterson to talk about the differences with season one.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-k0sir9",
-   "title": "David Krumholtz reveals unexpected career he’s considering after saying he’s stepping back from acting",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcV8xR3gtVTFEaHMzNW1WNGY2Szg0cFpYR01WQmVMWngtLS1xci1xQ2s2ZlFLVHFPWXdpSnpFX3Z4eUtoa19KSS01R3AwZ3ZyM3owZXR3dzdqTkQ5anBjVDhLd0hfckRQYXFRRWFyQ0VBS1hFY29QdElseEt4VkVxSkdqMGlFWnpFcXI5MVJXNUdfM09pSkVNcXJhXzE2Zw?oc=5",
-   "date": "2026-12-28T17:39:29.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-1vml2rl",
-   "title": "‘Barbara Mandrell and the Mandrell Sisters’ stars reunite nearly 45 years after variety series ended",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdUtKVmYwdDFXOWxVUXhva21qc1ZJZlk0MlVtcUpOUFpLTHJlMHJ0NUszT1RXeGpHZWZ5Q0w0anA2R3dmZU1fWXVQSVlkOEFTRHgzam5TcDJNXzRxYWluTURxNDZlb3BBaHJONFY3Z21DcW9YdXZHOXM0UkxLQjlaMGhaSmVGOXVMSWM1LXJ3WlVUSkFxRzUtYi1GNVViU3pYTkdFV05WejdGb3c?oc=5",
-   "date": "2026-12-28T17:29:57.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-hyje2d",
-   "title": "Ethel Cain Posts Tumblr Screed About Rumored Lana Del Rey Song",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91LXk4QVd0aW1VZlJYQmRKZWJZeE5Ici1RaEo2VVVteGpuVjR5V2VYaHVON2ZwQ0lyVWFveXM4bDFYV215bkZHcVVxMktqLXN4S0RlcVNfTFVNdl9sUm9QY3Nqd05TSjg2WnVBNWgyVGtFaXczOFAybjVR?oc=5",
-   "date": "2026-12-28T17:25:05.000Z",
-   "source": "Vulture",
-   "domain": "vulture.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-8otipk",
-   "title": "Clint Eastwood’s Divided Selves",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPc3V5RlU2akhQV2R0OVhaWDRvMDIyTUNSX2xlRjVJZXhhNFNSdk4tbDRhV1FtWGRydUVMa1ZVOEZkREVpRDVHbU9TOWdfSURydjVvZTd6YkhsZFpnREczU0Z3OFNTdnBCZi03a0JUX1YyYTRGTmpDMGNwSS1WLXJNZ2czcUZnTHo5X3BNSVZn?oc=5",
-   "date": "2026-12-28T17:12:27.000Z",
-   "source": "Vulture",
-   "domain": "vulture.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-w3pas5",
-   "title": "‘Bridgerton’ boss previews ‘hardcore yearning’ in Francesca and Michaela’s ‘slow burn’ love story (exclusive)",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTGo0cjN0QlpQNEs3M0d5U0gwbFRVSnoyaVBYVFBlS05HMnp1OTh3QmJmc0puV3d0NmRZVDE2N1B1cVRFZ2hCYkV6U3VzX2ExZm51aUJiR1ZVc1VtTW1wRzVCODAxWnhPMUQ3NjlGdThLTDNpbkduVFF2UFV1TTlqeDkxa1pSU2NhYXVQYkY5a1BPVVM0?oc=5",
-   "date": "2026-12-28T17:00:00.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "variety-vzhaar",
-   "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
-   "url": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/",
-   "date": "2026-12-28T16:34:33.000Z",
-   "source": "Variety",
-   "domain": "variety.com",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDAVDO_WD051_2885fb.jpg",
-   "summary": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-1foueq3",
-   "title": "Ashlee Simpson and Pete Wentz’s son Bronx is all grown up and headed to college next fall",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOS0hCb1VpRUd3WGZmcW1JMHRYaGRzSWFFYzN4dW03dzI1Z2d5a1BRWlBhb2ZWa3NkekF1a2ExSGItWlR6TGM2dTYyT0p3LXhkZWlreXE2d05sbkF4WGRBcUdOQS1oa2FtWDUtN2JrUXlQQThEakpmZVVzb2lXYmpoSDhKeW9La2Z1NGc?oc=5",
-   "date": "2026-12-28T16:30:00.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-r0gn8",
-   "title": "Awards Circuit HQ",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5hZjdFMHpmWjZhbWVHV2syTVdwWUJoWEJBRUs4SENQZzB2TnM5Qk1wNEtPVEc0dVNEd25oUlJOQThySTVqQkFULVpySFVkLXNBRWhWQ2J2VHZpUHB1MHc?oc=5",
-   "date": "2026-12-28T16:15:09.000Z",
-   "source": "Variety",
-   "domain": "variety.com",
-   "seen": "2026-12-25T21:27:59.520Z"
-  },
-  {
-   "id": "pop-6keh27",
-   "title": "‘SNL’ alum Chris Parnell admits to drinking too many cosmos at Fred Armisen’s birthday party",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPOWhuOHhyN1hCMV9IeHJkV290SkJubkpFNnAxbHA5OVRlRE1wNVFUVXVVYVJUWVlMTy1DMUdaVklNc0JXQUVCRExFZ0Rlbkw0SFpXVzBSdnV3Ti1oSXE2WEVtWnVPVU9PMURLSXk3cFRSMGhjOFM4eFR4enlPemhuYjlXWWU3LUtwdFFMRF9n?oc=5",
-   "date": "2026-12-28T16:15:00.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "thr-sem3hr",
-   "title": "AMC Theatres Touts Record-Breaking Xmas Box Office Frame",
-   "url": "https://www.hollywoodreporter.com/business/business-news/dunesday-amc-theatres-record-breaking-1236786362/",
-   "date": "2026-12-28T16:07:54.000Z",
-   "source": "The Hollywood Reporter",
-   "domain": "hollywoodreporter.com",
-   "summary": "A festive Imax reported ‘Dune: Part Three’ delivered its “biggest Christmas weekend” ever.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-mepjx1",
-   "title": "‘Harry Potter’ star Kit Harington addresses J.K. Rowling controversy",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNOHpDQ09TeDBIaXNLN1pxVzFMRW9rWnZwVHdNNXBhTG1DOGpYSEFMUm9nTDR3X3NuS3JwYmtodjQ5ZTlQMFpvanRBSFZpWmdtX0JpQzVkRW0wMzdKQzdzYkZHbm1PLVJuQnFqS2F3dzByc2JEekhRMmlDQTZ2NHN1VE5yNjU2aGJ0YmpPM1hHRGY?oc=5",
-   "date": "2026-12-28T16:06:24.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-sp8348",
-   "title": "‘Designing Women’ stars remember Dixie Carter 16 years after her death",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQUUxtalRKNnlraEZvUGdMM3NmY2czMUZIN2U1YmxRSk11bnBVN1F1TnV0WHNYeUxscEtPcVpjeVRMNW9FNDlMc1FObnlnWjk0N2NMZzU5bzZuekFoTzNubnZHS0Z6ZFFIc3NrSXVXbnpjNndxUW1mVzVfUVhXTUxjS09XWWxSZw?oc=5",
-   "date": "2026-12-28T16:00:00.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-1cugwlf",
-   "title": "Ultimate Awards Guide 2027: Browse by Category",
-   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtR1ZZdlZOQlExZWx1bkM5UThOMDFOOTFZQlk5WEljOUJfcjhzX2lueExCbnFtZ3doejkyV2RiUW9pTjJWMUNOYnprMEFLRTA4R3Etazg3UGw4U016M1RrXzYtbw?oc=5",
-   "date": "2026-12-28T15:58:14.000Z",
-   "source": "Variety",
-   "domain": "variety.com",
-   "seen": "2026-12-29T02:50:42.773Z"
-  },
-  {
-   "id": "variety-1uny8wj",
-   "title": "Marlin ‘Boots’ Southerland, ‘Yellowstone’ and ‘No Country for Old Men’ Actor, Dies at 80",
-   "url": "https://variety.com/2026/tv/news/marlin-boots-southerland-dead-dies-yellowstone-1236985137/",
-   "date": "2026-12-28T15:57:55.000Z",
-   "source": "Variety",
-   "domain": "variety.com",
-   "image": "https://variety.com/wp-content/uploads/2026/12/MCDDEOF_EC209_a08176.jpg",
-   "summary": "Marlin “Boots” Southerland, an actor who starred in many Western tales like the series “Yellowstone” and films such as “Wyatt Earp” and “No Country for Old Men,” died on Christmas Day at 80 years old.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "pop-st9wff",
-   "title": "‘Yellowstone’ actor Boots Southerland dies at 80",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1aR0t2MDEyR2VwbEZVaDY3Z1J2QWE0Mmh2MlpmQjRWNEZscURBMVRnWnF4QkZRU1ZpU2FGc1lNcGJHeTRCVWluY2ZmX212eXFYakNSc21RUDVOSFVqSHQwU2MxYWkwUzVyR1FZNlZWaUZLUQ?oc=5",
-   "date": "2026-12-28T15:56:16.000Z",
-   "source": "Entertainment Weekly",
-   "domain": "ew.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "thr-no3ke0",
-   "title": "Paramount and Warner Bros. Archivists Are In Limbo",
-   "url": "https://www.hollywoodreporter.com/business/business-news/paramount-warner-bros-archivists-skydance-era-1236780088/",
-   "date": "2026-12-28T15:45:00.000Z",
-   "source": "The Hollywood Reporter",
-   "domain": "hollywoodreporter.com",
-   "summary": "The custodians of more than a century's worth of Hollywood movies, props and costumes have yet to get their marching orders in the Skydance era. The new year will bring cuts and consolidation.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "variety-1vhx1zg",
-   "title": "Kit Harington Calls Out James Bond Casting Search as ‘Shockingly White’ but Says Robert Pattinson Is the ‘Right Fit’: ‘There Were a Lot of White Actors on That List’",
-   "url": "https://variety.com/2026/film/news/kit-harington-james-bond-search-white-robert-pattinson-1236985132/",
-   "date": "2026-12-28T15:32:42.000Z",
-   "source": "Variety",
-   "domain": "variety.com",
-   "image": "https://variety.com/wp-content/uploads/2026/12/Dune-Part-Three-UK-Premiere-Special-Access-1000.jpg",
-   "summary": "Kit Harington was not in the running to become the next James Bond, the “Game of Thrones” actor confirmed in a new interview with The Independent, but he did find the whole search to be lacking in diversity.",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "thr-u2mv5k",
-   "title": "‘Hamilton’ Forced to Cancel Tour Dates in China, Hong Kong",
-   "url": "https://www.hollywoodreporter.com/lifestyle/arts/hamilton-forced-to-cancel-tour-dates-in-china-hong-kong-1236786352/",
-   "date": "2026-12-28T15:31:24.000Z",
-   "source": "The Hollywood Reporter",
-   "domain": "hollywoodreporter.com",
-   "summary": "The production says it was not able to secure final approvals from government officials.",
-   "seen": "2026-12-28T19:52:44.076Z"
   }
  ],
  "music": [
+  {
+   "id": "music-nfnklz",
+   "title": "Pitchfork",
+   "url": "https://pitchfork.com/",
+   "date": "2026-12-29T09:16:43.000Z",
+   "source": "Pitchfork",
+   "domain": "pitchfork.com",
+   "seen": "2026-12-28T01:30:11.132Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://media.pitchfork.com/photos/5935a027a28a096fc4292134/16:9/w_1280,c_limit/c53c3aba.jpg",
+   "summary": "The Most Trusted Voice in Music."
+  },
+  {
+   "id": "music-15uc2y5",
+   "title": "“B.B. asked to try a few licks on my guitar. He smiled and asked, ‘Why you working so hard?’” How B.B. King changed Billy Gibbons’ approach to guitar strings",
+   "url": "https://www.guitarworld.com/artists/guitarists/how-bb-king-changed-billy-gibbons-approach-to-guitar-strings",
+   "date": "2026-12-29T08:00:00.000Z",
+   "source": "Guitar World",
+   "domain": "guitarworld.com",
+   "seen": "2026-12-29T10:36:09.289Z",
+   "direct": 1,
+   "tried": 1,
+   "image": "https://cdn.mos.cms.futurecdn.net/wBikA9ZXnFKcBMeXEJmSm-1200-80.jpg",
+   "summary": "When the King speaks, his subjects listen"
+  },
+  {
+   "id": "music-mp5ka1",
+   "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
+   "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
+   "date": "2026-12-29T07:40:23.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "summary": "Here are the new albums coming in 2027. See Billboard's calendar of new music releases this year.",
+   "tried": 1,
+   "seen": "2026-12-28T19:52:44.076Z",
+   "direct": 1
+  },
+  {
+   "id": "music-1ycaak3",
+   "title": "Personal Trainer: Human Assholes Album Review",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5CTmJzY1U4MTlieWIxNHctUVJ6RkllU1k1Nmx4SzFnVk0xNlR0UWtidWpDY1ctcnNKSnZNUTZRY3NQU2NzcExtVUVxcG1UbndmX0hXMGhvSkNiZVUxMURUX3pycmdlWV9yM2djME5RTQ?oc=5",
+   "date": "2026-12-29T05:00:00.000Z",
+   "source": "Pitchfork",
+   "domain": "pitchfork.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "music-1ix4jhi",
+   "title": "David Bowie’s Son Shares Rare Interview of His Dad ‘With the Least Masking’",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTGpMNkUzZS1rNnEzZXdaYTNrQXdaV2lxNWtGZkU0Z01mTTRYVEdXbFdMWHVKNWdYeWhBQmRXbk9YM0QxaEJyRnQzVEcwY0d1YWxWVjlsTXRJUEJDdzdtQlZiOWdXUEZxMWt3QVlzUUNFWmFxbUdGdlZlajREbmxuRmpaMTctZTk0RG5vcnNsdkhEejgxcko5UWNyei1BdUw4cS1rV3Z1Yw?oc=5",
+   "date": "2026-12-29T04:26:04.000Z",
+   "source": "Rolling Stone",
+   "domain": "rollingstone.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "music-1oscmec",
+   "title": "The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke",
+   "url": "https://au.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke",
+   "date": "2026-12-29T03:11:25.000Z",
+   "source": "Rolling Stone Australia",
+   "domain": "au.rollingstone.com",
+   "image": "https://images-r2.thebrag.com/rs/uploads/2026/12/dave-keuning-killers-surgery.jpg?v=1798506867980",
+   "summary": "The Killers guitarist’s wife revealed the news while reflecting on a harrowing year that involved a violent home invasion.",
+   "tried": 1,
+   "seen": "2026-12-29T02:50:42.773Z",
+   "direct": 1
+  },
+  {
+   "id": "music-t3qwcx",
+   "title": "Page 781",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xVWpiWnZRNFV3WFFJQ0FDbThsa2l5N200blh2d1lGWWpRNmNoOEJCQmZWakZiUHVLRkp0QzZjWmpQMnJqY2xtWHRUR1I0bG42M24zcFpXbXp2Sy10Zl9lTFFMYmV5ZWpQekRMeVRPSVMxU3lY?oc=5",
+   "date": "2026-12-29T02:26:50.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
   {
    "id": "billboard-1htkcdf",
    "title": "How to Make a Vision Board for 2027: The Best Pictures, Quotes & Books to Manifest Your Goals for the New Year",
@@ -6509,38 +6583,31 @@
    "seen": "2026-12-29T02:50:42.773Z"
   },
   {
-   "id": "music-mp5ka1",
-   "title": "Looking Ahead: A Release Calendar of Upcoming Albums in 2027",
-   "url": "https://www.billboard.com/lists/new-albums-2027-calendar-new-music-releases-this-year/",
-   "date": "2026-12-29T01:40:23.000Z",
+   "id": "music-1xr9zpn",
+   "title": "Dating Share New Song \"kindofwhitetiger\": Listen",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MbkVwTXR3cmpGRDlSSzZENWpGTmxVeG40Vm5tUEJBRDJJN202cHlQOHVENnRQdGdkM0JBTTJjakZJb1oxTmU4MjBWNWhURTh5NHRGY2g3X2o4YjhVQmhwRy1ZNHdHaXNvYm9F?oc=5",
+   "date": "2026-12-29T00:40:00.000Z",
+   "source": "Stereogum",
+   "domain": "stereogum.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
+   "id": "music-jcpahd",
+   "title": "Page 950",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOakVMeXVfQ1pxazNieXhodFFRaGZtNXFvRVlrT0xZemhiOThOWlFMOFBydEczVjNDREZZTGFpeEV6aTV6V3Q3SUliUHFrLUZfZVFzUnVBcWpPVUdmWWtBTUYxWWhEZjBCVDBlSDZNN0U5R2hYZl9mZnI2VUNsUU1UOFJpbVZKYXNCU0RhV25nSC1XZThGM1V4dGJBc0N3RExOUTVoeg?oc=5",
+   "date": "2026-12-28T23:25:02.000Z",
    "source": "Billboard",
    "domain": "billboard.com",
-   "seen": "2026-12-28T19:52:44.076Z",
-   "direct": 1,
-   "tried": 1,
-   "summary": "Here are the new albums coming in 2027. See Billboard's calendar of new music releases this year."
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
-   "id": "music-1oscmec",
-   "title": "The Killers’ Dave Keuning to Undergo Heart Surgery After Surviving Stroke",
-   "url": "https://au.rollingstone.com/music/music-news/the-killers-dave-keuning-heart-surgery-after-stroke",
-   "date": "2026-12-29T01:21:10.000Z",
-   "source": "Rolling Stone Australia",
-   "domain": "au.rollingstone.com",
-   "seen": "2026-12-29T02:50:42.773Z",
-   "direct": 1,
-   "tried": 1,
-   "image": "https://images-r2.thebrag.com/rs/uploads/2026/12/dave-keuning-killers-surgery.jpg?v=1798506867980",
-   "summary": "The Killers guitarist’s wife revealed the news while reflecting on a harrowing year that involved a violent home invasion."
-  },
-  {
-   "id": "music-fb7uwu",
-   "title": "- Pitchfork",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeFBYMlpFYk1EWGc3RGFUcUl5TXB2WUZjXzZNX1VacFdZQzFTbk1XazExUWppRlVSSVNfNm02WlRFaUlpOUhUdURaVEdTSjZSWjAxZVRsMDJLY3V3aFkxTGV2cE5sdTlfTm4yZW5jbUF4ZExnYkE3NDJDOUljSmJYaUxVbmVoY3FBc3VjR19mZktfS2VHUnpUUk1KaS02aDk1OTU0MUZXVQ?oc=5",
-   "date": "2026-12-29T00:14:49.000Z",
-   "source": "Pitchfork",
-   "domain": "pitchfork.com",
-   "seen": "2026-12-28T01:30:11.132Z"
+   "id": "music-itcihh",
+   "title": "Page 694",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90dXFqd1pYTkZZQ3c0NFFDVHVwalphRkdyaVhqUzZJRXlQcVoyMkZPTzgwc215R3NuNGFkMExQRl9PRERSV0FWNE02WVctTER0aDhUUTduazJsSmwzeWNXX0JjcFlRd2VDSlE?oc=5",
+   "date": "2026-12-28T23:24:50.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "billboard-1feznhu",
@@ -6561,6 +6628,15 @@
    "source": "Rolling Stone",
    "domain": "rollingstone.com",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "music-f2a86i",
+   "title": "Page 767",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB0VkI0aTB1TEs4a0x0MkhyUDBzLXVPMkVQM1hkZEtGd1dYVl9RamhtRVVzS0NobWFGQk95bl96UGNKQVliTXQ3a1hwenNxR25YRGFjRElMVTZualJXMjZyLVFUV29ncFdDUUUycXkzZTR4UTI0?oc=5",
+   "date": "2026-12-28T23:07:11.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "billboard-hjzivc",
@@ -6768,6 +6844,15 @@
    "seen": "2026-12-28T19:52:44.076Z"
   },
   {
+   "id": "music-10c9pw9",
+   "title": "Page 782",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KR01GTXhPTU9RcmRObExFLW03bEU1RzNmY3JnSE5KLVNRaFBlZUEtMVZweF9ySTZRNk5MVE1lUjQ4NmhLWFFtTFZpenhVdnF0WF9PUHNnTnc3N1FnaUN2VUJvN1p5MkZyaVE?oc=5",
+   "date": "2026-12-28T18:44:37.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "music-1d4cd6u",
    "title": "Page 582",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQUTVCVTVES1dINl83OTBnRXBFekxpb0RtQ2lIdUlUSHBrY0RtQzRYOE5tb1lvWU1US1NvRWJ5bVZITEF3aTVJaklKV0xvb0NKQUdNQk4yRkFBU0hPa2ZHQXlKQmJEZGY1b0NXa3N2eTBZaFRzQm01Y3dOb0p0MUhWWVdGMXYxY2YtaUEwMlB2djk0c1NJb1Y1bmJ1RDhFVTN3bFdnTHVUaw?oc=5",
@@ -6775,6 +6860,15 @@
    "source": "Billboard",
    "domain": "billboard.com",
    "seen": "2026-12-29T02:50:42.773Z"
+  },
+  {
+   "id": "music-1rh2anj",
+   "title": "Music – Page 851",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5iZlByZGdsX3pBbHJFOEtDeGdtMXBPekxIVXZSVGNtUE40aW5KRWwwYXlObC1WdEltbTVpMDN4WnlxMV9TdGk4SEdzYVgwd3VKRlQ0ZGxDc0ZuMjVMcmJCcEtDZnNNdExLa25wb1c3MmtoclFHUVRrNVRB?oc=5",
+   "date": "2026-12-28T18:17:55.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "billboard-fxp2q1",
@@ -6838,6 +6932,15 @@
    "image": "https://www.billboard.com/wp-content/uploads/2026/12/bing-crosby-santa-hat-cr-Bing-Crosby-Estate-billboard-1800.jpg?w=237&h=147&crop=1",
    "summary": "He recorded collabs with everyone from The Mills Brothers to David Bowie.",
    "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
+   "id": "music-187xbcv",
+   "title": "Page 823",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBtb3BWdEZaTm9va2NPN2JSQ21FNTJzVXRMN3lhQzhMVlZfbzcwcmhWOVBNeGh0VVZ3SmJPR3NKUGV1bWlvSHVMbGFQRmhBNjBMR0ZWXy1DWTBzcVZqcGUzWVE5M1QtaXpwS192elFxYWQ4MEg1?oc=5",
+   "date": "2026-12-28T17:05:19.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "music-12i2yd2",
@@ -6986,6 +7089,15 @@
    "seen": "2026-12-28T19:52:44.076Z"
   },
   {
+   "id": "music-hxoyyr",
+   "title": "Page 523",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPX0EyaFdaX2F6M1k5Y2J6RmlZNFVhakZ2cmtrYjBia0J3Y29NYXhNY19hREpRU01ib1JoTHR0Q0Rlcmh5NlNOT0laWWxFUHlsbkxSY0t2NTc3d2huaDZSbC1SX2tzaXJ4and5QUV3eHhfQzhqZ1RtekJMcXNhWXduaFRoNlBfM2JCeUV3bk8xNUhndUhPdVp1Q2UtZEhPeTVZSEVxRFJFSQ?oc=5",
+   "date": "2026-12-28T12:24:33.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
+  },
+  {
    "id": "music-jo3hn2",
    "title": "How to turn a cheap acoustic into a great acoustic – 5 mods that will improve your guitar",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOU3RnWmRWVFdVN28ycXpwVXY3ODQ3a2Y2bGN4Ri1nQ3RCMi1pLXF6dFVFRlNuQlpJOE4tV3FlV2ttUmMzNndYLTh6X2lERm9MeHVtRnNPYThoNWxhSGppSEM1bjV5ZkNZTlY1OVBXVmJqS1hfdW5vcTVaWnNuMU9CYWhxakRfR05UYUlNd0Y0QlhCdkxEOC1KaGhfdm01R3Izc0k5S2w0OWZyTGJORU5UcnVDdWZ1N1k5NmpZ?oc=5",
@@ -7002,6 +7114,15 @@
    "source": "Billboard",
    "domain": "billboard.com",
    "seen": "2026-12-28T19:52:44.076Z"
+  },
+  {
+   "id": "music-ew0jep",
+   "title": "Page 779",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9ZYWR2dW1md25pZDYzeEEydmMyRXplNUtseUVLMDJ4RXZVQUhHeTZrVmZ6RTRwdFE5U0VBRXNGOGxSTm1nMVg3eUhJa3Joa3g2emFXdXl6aUdpNmFzRnpGbEFJUjhLSDFmTDB5VFJDUm9Tc2Rf?oc=5",
+   "date": "2026-12-28T10:40:20.000Z",
+   "source": "Billboard",
+   "domain": "billboard.com",
+   "seen": "2026-12-29T10:36:09.289Z"
   },
   {
    "id": "music-eddwfg",
@@ -7060,135 +7181,6 @@
    "source": "Billboard",
    "domain": "billboard.com",
    "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "music-wm56ke",
-   "title": "Page 758",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9OdHVoRUJ0Vlc1anFkOEFnT2E5UFZueE5DMEtEWmlQWjFXajlWeGY1WEI1YUw4Ty1jZVBpNFV1eGRHVU8tWUZXVjgyQ29QM0k5LVhHaWk4ejgwZHdIcGc3NlY3VDNENjllbFE?oc=5",
-   "date": "2026-12-28T07:27:53.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "seen": "2026-12-27T02:45:38.958Z"
-  },
-  {
-   "id": "music-19ne1ct",
-   "title": "“Robert asked, ‘Do you know a Led Zeppelin song called The Ocean?’ I just casually answered, ‘Yeah, I know that song’”: Robert Plant bassist Viktor Krauss on the genius of the legendary frontman – and the inspiration he gets from his sister Alison",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTW53OFpCcE9WS1BwTTNtWjMxc1MxX1ZFTzVCV1dUWFZuVnRjUm5TTE95WS16NG92MlFxSnlodV9RUlR3OW5oaVlBUlhOZGwzbXR5V2l5UDBqdm1DUWRlYlZacEdpZ2lEX3J4M0hyWjhQa1kzd29GRVh3TjRKN1ZmQWRNc295TWZDZkJ3YWZLZllUTUk?oc=5",
-   "date": "2026-12-28T07:00:00.000Z",
-   "source": "Guitar World",
-   "domain": "guitarworld.com",
-   "seen": "2026-12-28T19:52:44.076Z"
-  },
-  {
-   "id": "music-1q4tcdt",
-   "title": "Latin",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQMXVRblZMSDRZWmY0cE5UeTgyZDdUYnFLdld0Vk5kc1Q4cnBSSFI0ektzbTJkSEJCeFJWNHVuZlJoM19naUdhdUpGX1FSSWZEVmFCRV9mQU5TQm1NU2JMbUVvQTdKUWpuSGZlZUt5MFdTTDBFZWJyUUxWX2l1dUVYVmF3?oc=5",
-   "date": "2026-12-28T05:48:47.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "seen": "2026-12-26T19:35:42.709Z"
-  },
-  {
-   "id": "music-1qzae2m",
-   "title": "Page 476",
-   "url": "https://www.billboard.com/entry/view/id/60402/pn/all/p/0/page/476/?KSID=e4d80daf57fac68b2b811b0f16cafa2c",
-   "date": "2026-12-28T05:17:37.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "image": "https://www.billboard.com/wp-content/themes/vip/pmc-billboard-2021/assets/app/icons/icon-512x512.png",
-   "tried": 1,
-   "seen": "2026-12-27T16:51:31.659Z",
-   "direct": 1
-  },
-  {
-   "id": "music-gk1y0o",
-   "title": "claire rousay / Martyna Basta: hotel room Album Review",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQNjBCUUtRMk9iVUdvMXdxV3dFNms3d1g2V2thOGRHdkR5cVNoZXVnUXpKV2lyaWVkTW9SYlpwcC16SWs3NHl6NXJGMDZuMzJzMW56Qm56NTZYTjIySzBFWi1QM2twNmJGSWZQeXQ2OWVEUTJOQm9zQnZlT3l0aUEyT3dB?oc=5",
-   "date": "2026-12-28T05:00:00.000Z",
-   "source": "Pitchfork",
-   "domain": "pitchfork.com",
-   "seen": "2026-12-28T08:47:48.989Z"
-  },
-  {
-   "id": "music-sp4c",
-   "title": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVVRVcUFZcjlLVmkzNUpBTW5nWG1mbExnRk5NbWl4NVI5LUNaenI1c0V1SER1SXdwWkVrWVN2WmhlZzd1Wjh0MmxURGtTT0VJSjRtdi1EXy1HenhkdW5idnhwMktLd0I3Y3BwSllPanNHOWUwUi1TbEI3VDQyd2p6VkdaRzZxanhBeHRpZ3RYSm8?oc=5",
-   "date": "2026-12-28T03:28:13.000Z",
-   "source": "Rolling Stone Australia",
-   "domain": "au.rollingstone.com",
-   "seen": "2026-12-28T08:47:48.989Z"
-  },
-  {
-   "id": "music-192cz3o",
-   "title": "Beyond the Valley Confirms Refunds After First Two Days Cancelled",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWkNXQnVFdXNLXzhaX1ZJS2U1OUNkOGxfQWhma3ZjaF9LdFM0NDNmdkJ2S081LW9mR1pRb01mai1wRHpzOEJyTUswd2VoT2R3MndHbTh0dTFYa1BVeVdZTXlGUDNueDE0cFU0S3BmN0RwOEFBTVplem1sUHNiSDdkZkZLb2ZYNnZrSkZLNVEwU2laeVp2UW9TMFVxZw?oc=5",
-   "date": "2026-12-28T03:16:09.000Z",
-   "source": "Rolling Stone Australia",
-   "domain": "au.rollingstone.com",
-   "seen": "2026-12-29T02:50:42.773Z"
-  },
-  {
-   "id": "billboard-1mzgzbu",
-   "title": "Harry Styles Quietly Releases Surprise ‘Berlin, Berlin’ Video",
-   "url": "https://www.billboard.com/music/music-news/harry-styles-berlin-berlin-video-1236413701/",
-   "date": "2026-12-28T03:05:53.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/harry-styles-msg-30-nights-billboard-2026-bb14-elizabeth-renstrom-1-1200.jpg?w=237&h=147&crop=1",
-   "summary": "\"Berlin, Berlin. Out Now,\" Styles posted on social media Sunday (Dec. 27).",
-   "seen": "2026-12-28T08:47:48.989Z"
-  },
-  {
-   "id": "music-d3eo5n",
-   "title": "Page 745",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBCSzdXTW1iOFUyZVJ0S0RXSHVIVzF1cnFzMXVaWGpDWm5Xb0t1RVBjWmhhTEhzWnRvRHpTemtCUE42VTVVekQ5TEZ0eVVlaDJIZVF6WnpwTEMyWkxHdWpRU1Z4R1g1Sk1VMnc?oc=5",
-   "date": "2026-12-28T01:20:31.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "seen": "2026-12-28T08:47:48.989Z"
-  },
-  {
-   "id": "billboard-1mk1kdl",
-   "title": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
-   "url": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/",
-   "date": "2026-12-27T23:28:04.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "image": "https://www.billboard.com/wp-content/uploads/2026/12/ariana-grande-eternal-sunshine-tour-film-1800.jpg?w=237&h=147&crop=1",
-   "summary": "\"a hundred slides and words wouldn’t be nearly enough,\" Grande wrote alongside the pics.",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "music-4vkh7z",
-   "title": "Page 588",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQakxiUEc1ZHFOOXgtSWkwT09rSS1jSmJJSDdvbXduUWVzaG15ZVZpcUJSV1hVem5DSF9reWR4X1VlNzYxMFB1R3RMS182X21ZeFdtQWFTbjR3RW0yYjhsVUQ1OW9FemhGdFRMY09NeGZoZndiTlAyWWtzZGFNSHBNMHJmRlZlaGhOU1NENVd5SXpuS3FVVzdzeHJnQ2lYZ1NPWFR3M3dQTQ?oc=5",
-   "date": "2026-12-27T23:19:09.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "seen": "2026-12-28T08:47:48.989Z"
-  },
-  {
-   "id": "billboard-1tqj0p6",
-   "title": "Here’s Where to Watch 2026 Kennedy Center Honors Online for Free",
-   "url": "https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904/",
-   "date": "2026-12-27T23:00:00.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "image": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&h=512&crop=1",
-   "summary": "Stream the 49th annual gala on Dec. 27 — watch online free.",
-   "seen": "2026-12-28T01:30:11.132Z"
-  },
-  {
-   "id": "music-moj6iy",
-   "title": "Page 734",
-   "url": "https://www.billboard.com/author/allison-crist/0/page/734/",
-   "date": "2026-12-27T22:20:21.000Z",
-   "source": "Billboard",
-   "domain": "billboard.com",
-   "image": "https://www.billboard.com/wp-content/themes/vip/pmc-billboard-2021/assets/app/icons/icon-512x512.png",
-   "tried": 1,
-   "seen": "2026-12-28T01:30:11.132Z",
-   "direct": 1
   }
  ],
  "reddit": [
